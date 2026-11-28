@@ -2,7 +2,7 @@
 
 Generated from every registered source occurrence in this snapshot. This report is regenerated when books or reviewed language links change.
 
-**114,971 source occurrences**: Arabic text 89,033; English text 72,311; English source links 4,051.
+**114,983 source occurrences**: Arabic text 89,040; English text 72,318; English source links 4,051.
 
 Text and external-only links are counted separately. An English source link requires an internet connection and does not add searchable English quotation text to the offline bank. An unresolved alignment can still have Arabic from its original book.
 
@@ -11,13 +11,13 @@ Text and external-only links are counted separately. An English source link requ
 | Language | Occurrences | Arabic text | English text | English links | Missing Arabic | Missing English |
 |---|---:|---:|---:|---:|---:|---:|
 | ar | 32,267 | 32,267 | 32,185 | 69 | 0 | 13 |
-| bn | 74 | 0 | 0 | 4 | 70 | 70 |
+| bn | 75 | 0 | 0 | 4 | 71 | 71 |
 | bs | 3 | 0 | 0 | 0 | 3 | 3 |
 | de | 3 | 0 | 0 | 0 | 3 | 3 |
 | en | 3,684 | 0 | 3,684 | 0 | 14 | 0 |
 | fa | 14,382 | 13,910 | 540 | 13 | 472 | 13,829 |
 | fil | 2,354 | 2,276 | 1,998 | 0 | 78 | 356 |
-| hi | 33,115 | 24,607 | 29,277 | 1,289 | 2,394 | 2,549 |
+| hi | 33,126 | 24,614 | 29,284 | 1,289 | 2,398 | 2,553 |
 | ja | 3,520 | 366 | 327 | 0 | 3,154 | 3,193 |
 | ms | 147 | 0 | 0 | 0 | 147 | 147 |
 | pt | 8 | 0 | 0 | 0 | 8 | 8 |
@@ -30,7 +30,7 @@ Text and external-only links are counted separately. An English source link requ
 
 | Source edition | Language | Occurrences | Arabic text | English text | English links | Missing Arabic | Missing English |
 |---|---|---:|---:|---:|---:|---:|---:|
-| bn-hisn-islamhouse-mobile-7a1b5a04 | bn | 10 | 0 | 0 | 0 | 10 | 10 |
+| bn-hisn-islamhouse-mobile-7a1b5a04 | bn | 11 | 0 | 0 | 0 | 11 | 11 |
 | bn-islamhouse-qudsi-dbb1b453 | bn | 8 | 0 | 0 | 0 | 8 | 8 |
 | bn-islamhouse-selected-v1-ef7cff1f | bn | 7 | 0 | 0 | 0 | 7 | 7 |
 | bn-islamhouse-selected-v2-5c737ef8 | bn | 2 | 0 | 0 | 0 | 2 | 2 |
@@ -163,9 +163,9 @@ Text and external-only links are counted separately. An English source link requ
 | hadeethenc-zh-sqlite-a22a0e545c70b320 | zh-CN | 2,256 | 2,256 | 2,250 | 0 | 0 | 6 |
 | hadisuz-tirmidhi-uz-web | uz | 606 | 0 | 0 | 0 | 606 | 606 |
 | hi-hisn-risala-5443f762 | hi | 1 | 0 | 0 | 0 | 1 | 1 |
-| hi-hisn-risala-short80-55649737 | hi | 5 | 0 | 0 | 0 | 5 | 5 |
-| hi-islamhouse-encyclopedia-481dab05 | hi | 33 | 28 | 28 | 0 | 5 | 5 |
-| hi-islamhouse-hi300-2fc65776 | hi | 119 | 0 | 0 | 0 | 119 | 119 |
+| hi-hisn-risala-short80-55649737 | hi | 6 | 0 | 0 | 0 | 6 | 6 |
+| hi-islamhouse-encyclopedia-481dab05 | hi | 42 | 35 | 35 | 0 | 7 | 7 |
+| hi-islamhouse-hi300-2fc65776 | hi | 120 | 0 | 0 | 0 | 120 | 120 |
 | hi-mukhtasar-v1-4785913c | hi | 680 | 0 | 0 | 0 | 680 | 680 |
 | hi-mukhtasar-v2-d99bfae5 | hi | 732 | 0 | 0 | 0 | 732 | 732 |
 | hi-mukhtasar-v3-1cd9232b | hi | 626 | 0 | 0 | 0 | 626 | 626 |
