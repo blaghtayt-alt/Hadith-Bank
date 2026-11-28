@@ -40,13 +40,14 @@ jobs:
           RELEASE_MODE: ${{ inputs.mode }}
         run: |
           python ops/original-compat-pr63/build.py --mode "$RELEASE_MODE" --output "$RUNNER_TEMP/pr63"
-      - name: Upload the exact Pages archive
-        uses: actions/upload-artifact@v7.0.2
+      - name: Materialize the checked site tree
+        run: |
+          mkdir "$RUNNER_TEMP/pr63/site"
+          tar -xf "$RUNNER_TEMP/pr63/artifact.tar" -C "$RUNNER_TEMP/pr63/site"
+      - name: Upload using the canonical Pages packager
+        uses: actions/upload-pages-artifact@v4
         with:
-          name: github-pages
-          path: ${{ runner.temp }}/pr63/artifact.tar
-          if-no-files-found: error
-          compression-level: 6
+          path: ${{ runner.temp }}/pr63/site
           retention-days: 2
       - name: Keep exact release measurements
         uses: actions/upload-artifact@v7.0.2
