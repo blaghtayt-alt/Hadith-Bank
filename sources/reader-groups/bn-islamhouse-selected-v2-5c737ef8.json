@@ -11,7 +11,7 @@
         "language": "bn",
         "source_text_field": "text_translation",
         "source_text_sha256": "e832d8d69a0222c98ad92dda049ee9722f79355d0d9f347ca563b3dd492efc4f",
-        "source_file_sha256": "50222b3c0e83f7f949c94a69d2211670ea870f616e504ac2e6666562ae95cb21",
+        "source_file_sha256": "75d09022a303924e08c50e6cf02d18d42cd64f6cbc5bea04e1ae1e4d574f9710",
         "source_record_sha256": "3c028b9dcf3eeeedda96a3690aeb1c44c29b47ae7c1df7a31970c54167a2ed82",
         "source_locator_sha256": "77915b96ebf4e53446b90f8e96e9d7c18d9e6ec9dd86074426323f25ffb5470f"
       },
@@ -43,7 +43,7 @@
         "language": "bn",
         "source_text_field": "text_translation",
         "source_text_sha256": "edaf7ffb6d889607216e51794cd4157c499a1f6fe6f9fdc379c294c969ad5022",
-        "source_file_sha256": "50222b3c0e83f7f949c94a69d2211670ea870f616e504ac2e6666562ae95cb21",
+        "source_file_sha256": "75d09022a303924e08c50e6cf02d18d42cd64f6cbc5bea04e1ae1e4d574f9710",
         "source_record_sha256": "e2d84994c53129ca6c82e6b31e65af79b6c3fc22277f8662643f4402240916a5",
         "source_locator_sha256": "058e5a081e37c035548576e34cac936b209531fa371b21001990ffee180d6b8a"
       },
@@ -65,6 +65,70 @@
         "evidence": "Original publisher attributes exact current wording to Bukhari; linked Bank Bukhari row carries all printed Arabic clauses. Related Muslim 1734 has سكنوا rather than printed بشروا. Both printed Bengali calligraphic blessings are legible and represented as their words.",
         "qualifications": [
           "Print spans and source roles preserved. Biography and teaching notes remain outside the quotation."
+        ]
+      }
+    },
+    {
+      "source": {
+        "record_id": "bn:islamhouse-selected-v2-5c737ef8:h055",
+        "source_id": "bn-islamhouse-selected-v2-5c737ef8",
+        "language": "bn",
+        "source_text_field": "text_translation",
+        "source_text_sha256": "f3ceda9b6ee28b3aa47b234dc979518310ac04c367c3ab1c879917395832ec0f",
+        "source_file_sha256": "75d09022a303924e08c50e6cf02d18d42cd64f6cbc5bea04e1ae1e4d574f9710",
+        "source_record_sha256": "2849ea644729f492fa5ab4e42619f1b5b1797471e0da5a2711629797e017dcd6",
+        "source_locator_sha256": "884e02d88e3f0bf80c4c2a79fb33672b551508dd65d95f2340d48040b3819bf2"
+      },
+      "target": {
+        "record_id": "fawaz:df57907be352:bukhari:706",
+        "source_id": "fawaz-bukhari-df57907be352-ar",
+        "language": "ar",
+        "source_text_field": "text_arabic",
+        "source_text_sha256": "db7f39715a5dffacf907d48fe2cf701ec02039e08f60ee00dbad88f133082904",
+        "source_file_sha256": "8e3e475ce781d78077122ba9bfa479cf20b88a992c5ac60b08d51070e8ca2357",
+        "source_record_sha256": "21831e5ef1f32895aa64bc08050e25d9ad057eb5d028a1e825b66f792220d00f",
+        "source_locator_sha256": "8e1ea621298b72c74f7f131367871b38add34b78b2ee27c51eb6566772e1e2af"
+      },
+      "relation": "same_narration_core",
+      "review": {
+        "reviewer": "Books Maestro and ordinary ChatGPT Extra High",
+        "human_review": false,
+        "evidence": "Anas describes the Prophet praying briefly while completing the prayer. The Bengali is a contextual rendering of the two verbs, not a quotation by the Prophet. The editor explicitly attributes wording to Bukhari; the congregational applications in the publisher lessons are excluded. The source’s visible calligraphic honorifics are represented in readable Unicode.",
+        "method": "Whole original translation and exact existing Arabic span comparison",
+        "qualifications": [
+          "Anas describes the Prophet praying briefly while completing the prayer. The Bengali is a contextual rendering of the two verbs, not a quotation by the Prophet. The editor explicitly attributes wording to Bukhari; the congregational applications in the publisher lessons are excluded. The source’s visible calligraphic honorifics are represented in readable Unicode."
+        ]
+      }
+    },
+    {
+      "source": {
+        "record_id": "bn:islamhouse-selected-v2-5c737ef8:h056",
+        "source_id": "bn-islamhouse-selected-v2-5c737ef8",
+        "language": "bn",
+        "source_text_field": "text_translation",
+        "source_text_sha256": "9b5ce0e5497e60ddc6a6843eba934c13615ef229424bb3a209ae38caca2412c1",
+        "source_file_sha256": "75d09022a303924e08c50e6cf02d18d42cd64f6cbc5bea04e1ae1e4d574f9710",
+        "source_record_sha256": "b9fe71ce5d43faaa979f764f1edc3232ff0e247a91459c6e64709d5372136651",
+        "source_locator_sha256": "8970400a147acc989afa09bfe7644c8376d30b5f954b47270229a8d62a33240d"
+      },
+      "target": {
+        "record_id": "fawaz:df57907be352:muslim:4492",
+        "source_id": "fawaz-muslim-df57907be352-ar-part-003",
+        "language": "ar",
+        "source_text_field": "text_arabic",
+        "source_text_sha256": "e4cbb760a6ba5305e188eea476a87406a7a26fbc233b07fab8e5e3dd8e745ef2",
+        "source_file_sha256": "789bd951f8460fc3ea337fbf77746913ef0778613dc1864d7635394f60712982",
+        "source_record_sha256": "2dd7374693bfdadd0eecd817394809e7d2062ce57c507163a0728db178e35570",
+        "source_locator_sha256": "e8aa602f1783b7d9b5584953c943ca8e70e8c209a20338930323c33edf4da8ef"
+      },
+      "relation": "same_narration_core",
+      "review": {
+        "reviewer": "Books Maestro and ordinary ChatGPT Extra High",
+        "human_review": false,
+        "evidence": "Aisha reports one prophetic statement. The Bengali religious-innovation explanation is contextual; the repeated printed “বলেছেন: বলেছেন:” is preserved as a source anomaly, not two separate speeches. Muslim 4492 matches the source-local wording “مِنْهُ”; the Bukhari 2697 candidate reads “فِيهِ”, and no Bukhari wording-owner claim is made. The source’s visible calligraphic honorifics are represented in readable Unicode.",
+        "method": "Whole original translation and exact existing Arabic span comparison",
+        "qualifications": [
+          "Aisha reports one prophetic statement. The Bengali religious-innovation explanation is contextual; the repeated printed “বলেছেন: বলেছেন:” is preserved as a source anomaly, not two separate speeches. Muslim 4492 matches the source-local wording “مِنْهُ”; the Bukhari 2697 candidate reads “فِيهِ”, and no Bukhari wording-owner claim is made. The source’s visible calligraphic honorifics are represented in readable Unicode."
         ]
       }
     }
