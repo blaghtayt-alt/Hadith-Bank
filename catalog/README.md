@@ -1,6 +1,6 @@
 # All-materials catalog
 
-This public bank contains **114,995 source occurrences** in 15 languages, plus **83 preserved legacy source files**.
+This public bank contains **115,007 source occurrences** in 15 languages, plus **83 preserved legacy source files**.
 
 Counts describe source occurrences across translations and editions. They are not unique canonical Hadith totals.
 
@@ -16,7 +16,7 @@ Counts describe source occurrences across translations and editions. They are no
 | Chinese | hadeethenc | `sqlite-a22a0e545c70b320` | 2,256 | [Read](../browse/zh-CN/hadeethenc/sqlite-a22a0e545c70b320/README.md) | [Original file](../sources/hadeethenc/snapshots/2026-11-11/raw/zh.sqlite) |
 | Uzbek | hadeethenc | `sqlite-8241193c5ac1f3bc` | 420 | [Read](../browse/uz/hadeethenc/sqlite-8241193c5ac1f3bc/README.md) | [Original file](../sources/hadeethenc/snapshots/2026-11-11/raw/uz.sqlite) |
 | Hindi | hadeethenc | `sqlite-3b74b6c4da6dc883` | 2,314 | [Read](../browse/hi/hadeethenc/sqlite-3b74b6c4da6dc883/README.md) | [Original file](../sources/hadeethenc/snapshots/2026-11-11/raw/hi.sqlite) |
-| Bengali | hisn-al-muslim | `islamhouse-mobile-7a1b5a04` | 11 | [Read](../browse/bn/hisn-al-muslim/islamhouse-mobile-7a1b5a04/README.md) | [Original file](../materials/bn-hisn-islamhouse-mobile-7a1b5a04/source.json) |
+| Bengali | hisn-al-muslim | `islamhouse-mobile-7a1b5a04` | 15 | [Read](../browse/bn/hisn-al-muslim/islamhouse-mobile-7a1b5a04/README.md) | [Original file](../materials/bn-hisn-islamhouse-mobile-7a1b5a04/source.json) |
 | Bengali | sahih-hadith-qudsi | `islamhouse-adawi-1438-dbb1b453` | 11 | [Read](../browse/bn/sahih-hadith-qudsi/islamhouse-adawi-1438-dbb1b453/README.md) | [Original file](../materials/bn-islamhouse-qudsi-dbb1b453/source.json) |
 | Bengali | selected-hadith-bengali | `islamhouse-rabwah-1433-v1-ef7cff1f` | 7 | [Read](../browse/bn/selected-hadith-bengali/islamhouse-rabwah-1433-v1-ef7cff1f/README.md) | [Original file](../materials/bn-islamhouse-selected-v1-ef7cff1f/source.json) |
 | Bengali | selected-hadith-bengali | `islamhouse-rabwah-v2-5c737ef8` | 2 | [Read](../browse/bn/selected-hadith-bengali/islamhouse-rabwah-v2-5c737ef8/README.md) | [Original file](../materials/bn-islamhouse-selected-v2-5c737ef8/source.json) |
@@ -233,7 +233,7 @@ Counts describe source occurrences across translations and editions. They are no
 | Chinese | nasai | `iman-quran-excerpts-ae2c075` | 1 | [Read](../browse/zh-CN/nasai/iman-quran-excerpts-ae2c075/README.md) | [Original file](../materials/quran-excerpts-zh-cn-nasai/source-bundle.json) |
 | Chinese | tirmidhi | `iman-quran-excerpts-ae2c075` | 6 | [Read](../browse/zh-CN/tirmidhi/iman-quran-excerpts-ae2c075/README.md) | [Original file](../materials/quran-excerpts-zh-cn-tirmidhi/source-bundle.json) |
 | Chinese | unclassified | `iman-quran-excerpts-ae2c075` | 2 | [Read](../browse/zh-CN/unclassified/iman-quran-excerpts-ae2c075/README.md) | [Original file](../materials/quran-excerpts-zh-cn-unclassified/source-bundle.json) |
-| Urdu | hisn-al-muslim | `islamhouse-1436-71ceda4c` | 13 | [Read](../browse/ur/hisn-al-muslim/islamhouse-1436-71ceda4c/README.md) | [Original file](../materials/ur-hisn-islamhouse-1436-71ceda4c/source.json) |
+| Urdu | hisn-al-muslim | `islamhouse-1436-71ceda4c` | 21 | [Read](../browse/ur/hisn-al-muslim/islamhouse-1436-71ceda4c/README.md) | [Original file](../materials/ur-hisn-islamhouse-1436-71ceda4c/source.json) |
 | Vietnamese | 200-golden-hadith | `pdf-c7dcc5d2a0abffdd` | 200 | [Read](../browse/vi/200-golden-hadith/pdf-c7dcc5d2a0abffdd/README.md) | [Original file](../attachments/attachments-vi-920394517894aea9/sources/vi/200-golden-hadith/pdf-c7dcc5d2a0abffdd/source.pdf) |
 | Vietnamese | abu-dawud | `pdf-d9b954eb26087bf4` | 84 | [Read](../browse/vi/abu-dawud/pdf-d9b954eb26087bf4/README.md) | [Original file](../attachments/attachments-vi-920394517894aea9/sources/vi/abu-dawud/pdf-d9b954eb26087bf4/source.pdf) |
 | Vietnamese | abu-dawud | `pdf-f3309a8aac2dc05c` | 81 | [Read](../browse/vi/abu-dawud/pdf-f3309a8aac2dc05c/README.md) | [Original file](../attachments/attachments-vi-920394517894aea9/sources/vi/abu-dawud/pdf-f3309a8aac2dc05c/source.pdf) |
@@ -289,7 +289,7 @@ Counts describe source occurrences across translations and editions. They are no
 | Classification | Source occurrences |
 | --- | ---: |
 | Ai | 2 |
-| Human | 113,828 |
+| Human | 113,840 |
 | Unknown | 1,165 |
 
 The scoped [owner source confirmation](provenance-policy.json) determines the current Human, AI and Unknown grouping. Copied old-bank source documents and their extracted quotations remain Unknown pending owner confirmation.
@@ -299,7 +299,7 @@ The scoped [owner source confirmation](provenance-policy.json) determines the cu
 | Original evidence category | Source occurrences |
 | --- | ---: |
 | `publisher_human_workflow` | 8,423 |
-| `unknown` | 75,061 |
+| `unknown` | 75,073 |
 | `human_translator_credited` | 30,642 |
 | `ai_translation` | 2 |
 | `legacy_source_history` | 867 |

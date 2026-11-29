@@ -2,7 +2,7 @@
 
 Generated from every registered source occurrence in this snapshot. This report is regenerated when books or reviewed language links change.
 
-**114,995 source occurrences**: Arabic text 89,046; English text 72,324; English source links 4,051.
+**115,007 source occurrences**: Arabic text 89,046; English text 72,324; English source links 4,051.
 
 Text and external-only links are counted separately. An English source link requires an internet connection and does not add searchable English quotation text to the offline bank. An unresolved alignment can still have Arabic from its original book.
 
@@ -11,7 +11,7 @@ Text and external-only links are counted separately. An English source link requ
 | Language | Occurrences | Arabic text | English text | English links | Missing Arabic | Missing English |
 |---|---:|---:|---:|---:|---:|---:|
 | ar | 32,267 | 32,267 | 32,185 | 69 | 0 | 13 |
-| bn | 80 | 0 | 0 | 4 | 76 | 76 |
+| bn | 84 | 0 | 0 | 4 | 80 | 80 |
 | bs | 3 | 0 | 0 | 0 | 3 | 3 |
 | de | 3 | 0 | 0 | 0 | 3 | 3 |
 | en | 3,684 | 0 | 3,684 | 0 | 14 | 0 |
@@ -21,7 +21,7 @@ Text and external-only links are counted separately. An English source link requ
 | ja | 3,520 | 366 | 327 | 0 | 3,154 | 3,193 |
 | ms | 147 | 0 | 0 | 0 | 147 | 147 |
 | pt | 8 | 0 | 0 | 0 | 8 | 8 |
-| ur | 244 | 0 | 0 | 12 | 236 | 232 |
+| ur | 252 | 0 | 0 | 12 | 244 | 240 |
 | uz | 9,780 | 9,015 | 452 | 0 | 765 | 9,328 |
 | vi | 4,555 | 1,347 | 1,327 | 0 | 3,208 | 3,228 |
 | zh-CN | 10,835 | 5,245 | 2,521 | 2,664 | 5,590 | 5,650 |
@@ -30,7 +30,7 @@ Text and external-only links are counted separately. An English source link requ
 
 | Source edition | Language | Occurrences | Arabic text | English text | English links | Missing Arabic | Missing English |
 |---|---|---:|---:|---:|---:|---:|---:|
-| bn-hisn-islamhouse-mobile-7a1b5a04 | bn | 11 | 0 | 0 | 0 | 11 | 11 |
+| bn-hisn-islamhouse-mobile-7a1b5a04 | bn | 15 | 0 | 0 | 0 | 15 | 15 |
 | bn-islamhouse-qudsi-dbb1b453 | bn | 11 | 0 | 0 | 0 | 11 | 11 |
 | bn-islamhouse-selected-v1-ef7cff1f | bn | 7 | 0 | 0 | 0 | 7 | 7 |
 | bn-islamhouse-selected-v2-5c737ef8 | bn | 2 | 0 | 0 | 0 | 2 | 2 |
@@ -298,7 +298,7 @@ Text and external-only links are counted separately. An English source link requ
 | quran-excerpts-zh-cn-nasai | zh-CN | 1 | 0 | 0 | 0 | 1 | 1 |
 | quran-excerpts-zh-cn-tirmidhi | zh-CN | 6 | 6 | 1 | 0 | 0 | 5 |
 | quran-excerpts-zh-cn-unclassified | zh-CN | 2 | 0 | 0 | 0 | 2 | 2 |
-| ur-hisn-islamhouse-1436-71ceda4c | ur | 13 | 0 | 0 | 0 | 13 | 13 |
+| ur-hisn-islamhouse-1436-71ceda4c | ur | 21 | 0 | 0 | 0 | 21 | 21 |
 | zh-abu-dawud-yu-2002-doc | zh-CN | 2,828 | 2,827 | 162 | 2,664 | 1 | 2 |
 | zh-cn-hisn-muslim-1a09ee75 | zh-CN | 251 | 0 | 0 | 0 | 251 | 251 |
 | zh-cn-ibn-majah-yu-2013 | zh-CN | 4,354 | 50 | 49 | 0 | 4,304 | 4,305 |
