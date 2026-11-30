@@ -4,7 +4,7 @@
 
 [Read this edition online](https://blaghtayt-alt.github.io/Hadith-Bank/browse/bn/hisn-al-muslim/islamhouse-mobile-7a1b5a04/)
 
-Edition: `islamhouse-mobile-7a1b5a04` · 76 source occurrences.
+Edition: `islamhouse-mobile-7a1b5a04` · 91 source occurrences.
 
 [Book index](../README.md) · [Language index](../../README.md) · [All languages](../../../README.md)
 
@@ -13,4 +13,4 @@ Each page contains up to 25 records. Source texts, versions and review flags rem
 - [Narrations 1–25](page-0001.md)
 - [Narrations 26–50](page-0002.md)
 - [Narrations 51–75](page-0003.md)
-- [Narrations 76–76](page-0004.md)
+- [Narrations 76–91](page-0004.md)
