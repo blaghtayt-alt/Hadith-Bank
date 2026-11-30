@@ -4,10 +4,11 @@
 
 [Read this edition online](https://blaghtayt-alt.github.io/Hadith-Bank/browse/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/)
 
-Edition: `islamhouse-hisn-hindi-80-page-55649737` · 24 source occurrences.
+Edition: `islamhouse-hisn-hindi-80-page-55649737` · 43 source occurrences.
 
 [Book index](../README.md) · [Language index](../../README.md) · [All languages](../../../README.md)
 
 Each page contains up to 25 records. Source texts, versions and review flags remain separate.
 
-- [Narrations 1–24](page-0001.md)
+- [Narrations 1–25](page-0001.md)
+- [Narrations 26–43](page-0002.md)
