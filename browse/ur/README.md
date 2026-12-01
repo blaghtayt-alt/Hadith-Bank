@@ -11,4 +11,5 @@
 - [موطأ مالك — Muwatta of Imam Malik](malik/README.md) — 27 source occurrences
 - [صحيح مسلم — Sahih Muslim](muslim/README.md) — 122 source occurrences
 - [سنن النسائي — Sunan al-Nasai](nasai/README.md) — 6 source occurrences
+- [Forty Hadith of an-Nawawi](nawawi/README.md) — 253 source occurrences
 - [جامع الترمذي — Jami al-Tirmidhi](tirmidhi/README.md) — 63 source occurrences

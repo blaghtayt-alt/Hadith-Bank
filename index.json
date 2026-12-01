@@ -206,8 +206,8 @@
       "name": "Urdu",
       "catalog": "catalog/languages/ur.json",
       "materials_catalog": "catalog/languages/ur.json",
-      "record_count": 314,
-      "source_dataset_count": 8,
+      "record_count": 567,
+      "source_dataset_count": 9,
       "books": [
         "abu-dawud",
         "bukhari",
@@ -216,6 +216,7 @@
         "malik",
         "muslim",
         "nasai",
+        "nawawi",
         "tirmidhi"
       ],
       "readingIndex": "browse/ur/README.md"
@@ -4718,6 +4719,26 @@
       }
     },
     {
+      "id": "ur-islamhouse-diya-aeb2a2e2",
+      "kind": "records-v1",
+      "materialManifest": "materials/ur-islamhouse-diya-aeb2a2e2/manifest.json",
+      "count": 253,
+      "status": "published_pending_review",
+      "publicTextPublished": true,
+      "independentProQC": "pending",
+      "sourceReviewHistoryPreserved": true,
+      "publication": {
+        "visibility": "public",
+        "status": "published_pending_review",
+        "authorized": true,
+        "decision": "owner_requested_public_pending_review",
+        "decision_date_japan": "2026-12-01",
+        "manifest_path": "materials/ur-islamhouse-diya-aeb2a2e2/manifest.json",
+        "independent_qc_asserted": false,
+        "rights_clearance_asserted": false
+      }
+    },
+    {
       "id": "vietnamese-source-booklets",
       "kind": "pdf-intake-package-v1",
       "materialManifest": "materials/vietnamese-source-booklets/manifest.json",
@@ -4819,10 +4840,10 @@
     }
   ],
   "scope": "public_source_snapshots",
-  "recordCount": 115440,
+  "recordCount": 115693,
   "languageCount": 15,
   "countUnit": "source narration/entry occurrences across editions; not unique canonical Hadith",
-  "sourceDatasetCount": 273,
+  "sourceDatasetCount": 274,
   "sourceDatasets": [
     {
       "dataset_id": "hadeethenc-ja-sqlite-a81da9af28f854f6",
@@ -633557,6 +633578,165 @@
         "decision_date_japan": "2026-11-11",
         "policy_path": "catalog/provenance-policy.json",
         "source_declaration_evidence": "Named Urdu translator printed on physical page 1 of the exact 1436 AH edition."
+      }
+    },
+    {
+      "dataset_id": "ur-islamhouse-diya-aeb2a2e2",
+      "language": "ur",
+      "book_key": "nawawi",
+      "edition": "maktaba-al-salam-diya-e-nabawi-may-2023-aeb2a2e2",
+      "count": 253,
+      "release_status": "source_review_pending",
+      "source_file": "materials/ur-islamhouse-diya-aeb2a2e2/source.json",
+      "source_sha256": "1953ded851ce2ae955dc2e0a90e35fb355a206e3ba521b2b2821cb0a7ca10907",
+      "canonical_records_path": "materials/ur-islamhouse-diya-aeb2a2e2/records.json",
+      "canonical_records_sha256": "b0e7f3e7e1492235d67bd0da03a2434546e7bb37235d0b748f0ceae0e30a1b71",
+      "source_descriptor": {
+        "path": "materials/ur-islamhouse-diya-aeb2a2e2/source.json",
+        "sha256": "1953ded851ce2ae955dc2e0a90e35fb355a206e3ba521b2b2821cb0a7ca10907",
+        "size_bytes": 179041,
+        "name": "ضیائے نبوی اردو ترجمہ و شرح اربعین نووی",
+        "format": "json",
+        "url": "https://d1.islamhouse.com/data/ur/ih_books/single2/ur-diaa-nabawy.pdf"
+      },
+      "adapter": "records-v1",
+      "manifest_path": "materials/ur-islamhouse-diya-aeb2a2e2/manifest.json",
+      "publication": {
+        "visibility": "public",
+        "status": "published_pending_review",
+        "authorized": true,
+        "decision": "owner_requested_public_pending_review",
+        "decision_date_japan": "2026-12-01",
+        "manifest_path": "materials/ur-islamhouse-diya-aeb2a2e2/manifest.json",
+        "independent_qc_asserted": false,
+        "rights_clearance_asserted": false
+      },
+      "available_locally": true,
+      "public_text_published": true,
+      "supporting_files": [
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p163-source-reading.png",
+          "sha256": "ea0c71db15b203a2c1b4a104c0481f10c627297a2678e88f25956600ddf9534e",
+          "size_bytes": 182939
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p225-source-reading.png",
+          "sha256": "c6a6a1a5add3d8d173737ec4977ce10032a1a993c7d41515f501971093ec31db",
+          "size_bytes": 183382
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p234-source-reading.png",
+          "sha256": "c17f88f52310e3ea456523213c099af2b77aa48f6dcf3975f755d84545b0ba9a",
+          "size_bytes": 190678
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p243-source-reading.png",
+          "sha256": "e333cd0e9c73a21998aeb1b257ae2e66f4d7e1b8e1ff3b45de8b48d8c6f76f0b",
+          "size_bytes": 199518
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p248-source-reading.png",
+          "sha256": "145ed1d918ebeedfd61bbd43d0cf1afa09b96e6af5e0c76b4c20ee0f90f4de7e",
+          "size_bytes": 204881
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p201-source-reading.png",
+          "sha256": "0f342f3bce2142d01aa5d53d76636841793b254af13c3fc511f67532d33e153d",
+          "size_bytes": 193878
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p300-al-risalah-citation.png",
+          "sha256": "0e150dd1caa616cffe6c5af5f29adf3fff434202feee76f34d2455b91289c57d",
+          "size_bytes": 10948
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p196-source-reading.png",
+          "sha256": "e715f52c6a9403f28dfa4ce27d7d9aa740e243001346a44611698014c8e38691",
+          "size_bytes": 229418
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p136-source-reading.png",
+          "sha256": "339d7c7aecea8290176c34db5a4fe805ebb06961f527f4549fc500fdcc3534ea",
+          "size_bytes": 196829
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p137-source-reading.png",
+          "sha256": "deb2f8ed3bd60b33d8ceef042ff3d7e3da65ba98668ab31247232e18c8cfcccf",
+          "size_bytes": 207504
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p144-commentary-excerpt.png",
+          "sha256": "ac133773b9166671068c4ebfe5f991dcfd3d00d5f0903f7e7fbf31a84b5869ec",
+          "size_bytes": 57808
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p149-source-reading.png",
+          "sha256": "5064e2fc100caa106a57c5640bc11c38307b50548b0431f500f17b32bc06faf0",
+          "size_bytes": 185676
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p150-source-reading.png",
+          "sha256": "1d4765d1108e3bb6a15450b277119cdccac2f656ccb417246b38ac240e1798f5",
+          "size_bytes": 188528
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p151-source-reading.png",
+          "sha256": "fd6893f0028ef33b3bc5dc96bd210af9eb532fcb1f022e6b8100d610b10fc6fa",
+          "size_bytes": 196626
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p152-source-reading.png",
+          "sha256": "ac14ace967e89440384dc96f1ed8606e5a23009da7b14ea9d98fff39d2a0cf6d",
+          "size_bytes": 189375
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p182-commentary-excerpt.png",
+          "sha256": "e4cb98f237068b20271fcc69bd7ebe4877e7ff125cb6d20b9dae7134b951babd",
+          "size_bytes": 77979
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p200-source-reading.png",
+          "sha256": "5cc3ae83924b0b42c995e576124e213e6758009aa102ed2eeb99c9fe75a82f19",
+          "size_bytes": 187889
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p236-source-reading.png",
+          "sha256": "fdb58933673f21d452753624e17f17da740263c592408ecc23f4a345717ac16a",
+          "size_bytes": 190463
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p253-source-reading.png",
+          "sha256": "f4622b99f4b09f74248e6b5fb2cc5e3f3ac5ff12257c4b858cfcd921d6f86710",
+          "size_bytes": 201039
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p289-source-reading.png",
+          "sha256": "9dc91ca704450d17ef8c8f2b4186c856bedf9930d5915b642d2ccd7b8d9cdf64",
+          "size_bytes": 203208
+        }
+      ],
+      "source_name": "ضیائے نبوی اردو ترجمہ و شرح اربعین نووی",
+      "translation_provenance": {
+        "origin": "unknown",
+        "label": "Translation origin not established",
+        "basis": "No source-specific translation provenance supplied",
+        "human_involvement": "not_established",
+        "ai_translation": "unknown",
+        "evidence_ids": [],
+        "scope_note": "Original source metadata is preserved; current translation classification follows the recorded provenance evidence and owner policy.",
+        "policy_path": null,
+        "current_policy": {
+          "classification": "human",
+          "basis": "explicit_owner_default_for_new_books_unless_source_declares_otherwise",
+          "decision_date_japan": "2026-11-11",
+          "policy_path": "catalog/provenance-policy.json"
+        }
+      },
+      "current_translation_policy": {
+        "classification": "human",
+        "basis": "explicit_owner_default_for_new_books_unless_source_declares_otherwise",
+        "decision_date_japan": "2026-11-11",
+        "policy_path": "catalog/provenance-policy.json"
       }
     },
     {

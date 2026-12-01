@@ -2,7 +2,7 @@
 
 [Browse books online](https://blaghtayt-alt.github.io/Hadith-Bank/browse/) · [Book and source-edition directory](../catalog/BOOKS.md)
 
-115440 source occurrences, organized by language, book and source edition.
+115693 source occurrences, organized by language, book and source edition.
 
 Open a language, then a book and edition. Every page shows up to 25 narrations with their source, translator, translation origin and OCR review where applicable. Arabic, commentary and audit details are expandable. Repeated narrations and source versions are retained.
 
@@ -17,13 +17,13 @@ Open a language, then a book and edition. Every page shows up to 25 narrations w
 - [日本語 — Japanese](ja/README.md) — 3520 source occurrences
 - [ms](ms/README.md) — 147 source occurrences
 - [Português — Portuguese](pt/README.md) — 8 source occurrences
-- [اردو — Urdu](ur/README.md) — 314 source occurrences
+- [اردو — Urdu](ur/README.md) — 567 source occurrences
 - [O‘zbekcha — Uzbek](uz/README.md) — 9780 source occurrences
 - [Tiếng Việt — Vietnamese](vi/README.md) — 4555 source occurrences
 - [简体中文 — Chinese (Simplified)](zh-CN/README.md) — 10835 source occurrences
 
 [Other catalogued materials](materials/README.md) — 83 legacy documents and 12 private datasets listed separately.
 
-Source stream SHA-256: `be1b4b20e9b5642272abead8d7ff15864c5b153f0edf52b698a5d85ca0ebfd46`.
+Source stream SHA-256: `c39209d3c369c53e1c4aad4719791029ef5eb07a5968853cde6ffbffd3c8fd03`.
 
 These reading views do not change the source review status or certify narration authenticity.

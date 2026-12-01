@@ -2,7 +2,7 @@
   "schema": "hadith-bank-materials-v1",
   "title": "Hadith Bank",
   "scope": "public_source_snapshots",
-  "record_count": 115440,
+  "record_count": 115693,
   "count_unit": "source narration/entry occurrences across editions; not unique canonical Hadith",
   "by_language": {
     "ar": 32267,
@@ -16,21 +16,21 @@
     "ja": 3520,
     "ms": 147,
     "pt": 8,
-    "ur": 314,
+    "ur": 567,
     "uz": 9780,
     "vi": 4555,
     "zh-CN": 10835
   },
   "translation_origins": {
     "publisher_human_workflow": 8423,
-    "unknown": 75506,
+    "unknown": 75759,
     "human_translator_credited": 30642,
     "ai_translation": 2,
     "legacy_source_history": 867
   },
   "current_translation_origins": {
     "ai": 2,
-    "human": 114273,
+    "human": 114526,
     "unknown": 1165
   },
   "materials": [
@@ -628770,6 +628770,165 @@
       }
     },
     {
+      "dataset_id": "ur-islamhouse-diya-aeb2a2e2",
+      "language": "ur",
+      "book_key": "nawawi",
+      "edition": "maktaba-al-salam-diya-e-nabawi-may-2023-aeb2a2e2",
+      "count": 253,
+      "release_status": "source_review_pending",
+      "source_file": "materials/ur-islamhouse-diya-aeb2a2e2/source.json",
+      "source_sha256": "1953ded851ce2ae955dc2e0a90e35fb355a206e3ba521b2b2821cb0a7ca10907",
+      "canonical_records_path": "materials/ur-islamhouse-diya-aeb2a2e2/records.json",
+      "canonical_records_sha256": "b0e7f3e7e1492235d67bd0da03a2434546e7bb37235d0b748f0ceae0e30a1b71",
+      "source_descriptor": {
+        "path": "materials/ur-islamhouse-diya-aeb2a2e2/source.json",
+        "sha256": "1953ded851ce2ae955dc2e0a90e35fb355a206e3ba521b2b2821cb0a7ca10907",
+        "size_bytes": 179041,
+        "name": "ضیائے نبوی اردو ترجمہ و شرح اربعین نووی",
+        "format": "json",
+        "url": "https://d1.islamhouse.com/data/ur/ih_books/single2/ur-diaa-nabawy.pdf"
+      },
+      "adapter": "records-v1",
+      "manifest_path": "materials/ur-islamhouse-diya-aeb2a2e2/manifest.json",
+      "publication": {
+        "visibility": "public",
+        "status": "published_pending_review",
+        "authorized": true,
+        "decision": "owner_requested_public_pending_review",
+        "decision_date_japan": "2026-12-01",
+        "manifest_path": "materials/ur-islamhouse-diya-aeb2a2e2/manifest.json",
+        "independent_qc_asserted": false,
+        "rights_clearance_asserted": false
+      },
+      "available_locally": true,
+      "public_text_published": true,
+      "supporting_files": [
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p163-source-reading.png",
+          "sha256": "ea0c71db15b203a2c1b4a104c0481f10c627297a2678e88f25956600ddf9534e",
+          "size_bytes": 182939
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p225-source-reading.png",
+          "sha256": "c6a6a1a5add3d8d173737ec4977ce10032a1a993c7d41515f501971093ec31db",
+          "size_bytes": 183382
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p234-source-reading.png",
+          "sha256": "c17f88f52310e3ea456523213c099af2b77aa48f6dcf3975f755d84545b0ba9a",
+          "size_bytes": 190678
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p243-source-reading.png",
+          "sha256": "e333cd0e9c73a21998aeb1b257ae2e66f4d7e1b8e1ff3b45de8b48d8c6f76f0b",
+          "size_bytes": 199518
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p248-source-reading.png",
+          "sha256": "145ed1d918ebeedfd61bbd43d0cf1afa09b96e6af5e0c76b4c20ee0f90f4de7e",
+          "size_bytes": 204881
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p201-source-reading.png",
+          "sha256": "0f342f3bce2142d01aa5d53d76636841793b254af13c3fc511f67532d33e153d",
+          "size_bytes": 193878
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p300-al-risalah-citation.png",
+          "sha256": "0e150dd1caa616cffe6c5af5f29adf3fff434202feee76f34d2455b91289c57d",
+          "size_bytes": 10948
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p196-source-reading.png",
+          "sha256": "e715f52c6a9403f28dfa4ce27d7d9aa740e243001346a44611698014c8e38691",
+          "size_bytes": 229418
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p136-source-reading.png",
+          "sha256": "339d7c7aecea8290176c34db5a4fe805ebb06961f527f4549fc500fdcc3534ea",
+          "size_bytes": 196829
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p137-source-reading.png",
+          "sha256": "deb2f8ed3bd60b33d8ceef042ff3d7e3da65ba98668ab31247232e18c8cfcccf",
+          "size_bytes": 207504
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p144-commentary-excerpt.png",
+          "sha256": "ac133773b9166671068c4ebfe5f991dcfd3d00d5f0903f7e7fbf31a84b5869ec",
+          "size_bytes": 57808
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p149-source-reading.png",
+          "sha256": "5064e2fc100caa106a57c5640bc11c38307b50548b0431f500f17b32bc06faf0",
+          "size_bytes": 185676
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p150-source-reading.png",
+          "sha256": "1d4765d1108e3bb6a15450b277119cdccac2f656ccb417246b38ac240e1798f5",
+          "size_bytes": 188528
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p151-source-reading.png",
+          "sha256": "fd6893f0028ef33b3bc5dc96bd210af9eb532fcb1f022e6b8100d610b10fc6fa",
+          "size_bytes": 196626
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p152-source-reading.png",
+          "sha256": "ac14ace967e89440384dc96f1ed8606e5a23009da7b14ea9d98fff39d2a0cf6d",
+          "size_bytes": 189375
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p182-commentary-excerpt.png",
+          "sha256": "e4cb98f237068b20271fcc69bd7ebe4877e7ff125cb6d20b9dae7134b951babd",
+          "size_bytes": 77979
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p200-source-reading.png",
+          "sha256": "5cc3ae83924b0b42c995e576124e213e6758009aa102ed2eeb99c9fe75a82f19",
+          "size_bytes": 187889
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p236-source-reading.png",
+          "sha256": "fdb58933673f21d452753624e17f17da740263c592408ecc23f4a345717ac16a",
+          "size_bytes": 190463
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p253-source-reading.png",
+          "sha256": "f4622b99f4b09f74248e6b5fb2cc5e3f3ac5ff12257c4b858cfcd921d6f86710",
+          "size_bytes": 201039
+        },
+        {
+          "path": "materials/ur-islamhouse-diya-aeb2a2e2/evidence/p289-source-reading.png",
+          "sha256": "9dc91ca704450d17ef8c8f2b4186c856bedf9930d5915b642d2ccd7b8d9cdf64",
+          "size_bytes": 203208
+        }
+      ],
+      "source_name": "ضیائے نبوی اردو ترجمہ و شرح اربعین نووی",
+      "translation_provenance": {
+        "origin": "unknown",
+        "label": "Translation origin not established",
+        "basis": "No source-specific translation provenance supplied",
+        "human_involvement": "not_established",
+        "ai_translation": "unknown",
+        "evidence_ids": [],
+        "scope_note": "Original source metadata is preserved; current translation classification follows the recorded provenance evidence and owner policy.",
+        "policy_path": null,
+        "current_policy": {
+          "classification": "human",
+          "basis": "explicit_owner_default_for_new_books_unless_source_declares_otherwise",
+          "decision_date_japan": "2026-11-11",
+          "policy_path": "catalog/provenance-policy.json"
+        }
+      },
+      "current_translation_policy": {
+        "classification": "human",
+        "basis": "explicit_owner_default_for_new_books_unless_source_declares_otherwise",
+        "decision_date_japan": "2026-11-11",
+        "policy_path": "catalog/provenance-policy.json"
+      }
+    },
+    {
       "dataset_id": "chanlyislam:vi:200-golden-hadith:pdf-c7dcc5d2a0abffdd",
       "language": "vi",
       "book_key": "200-golden-hadith",
@@ -633195,8 +633354,8 @@
   },
   "search": {
     "records_path": "search/records.jsonl",
-    "records_sha256": "be1b4b20e9b5642272abead8d7ff15864c5b153f0edf52b698a5d85ca0ebfd46",
-    "count": 115440,
+    "records_sha256": "c39209d3c369c53e1c4aad4719791029ef5eb07a5968853cde6ffbffd3c8fd03",
+    "count": 115693,
     "shards": [
       {
         "path": "search/ja/hadeethenc/sqlite-a81da9af28f854f6/part-0001.jsonl",
@@ -640429,6 +640588,24 @@
         "bytes": 436860
       },
       {
+        "path": "search/ur/nawawi/maktaba-al-salam-diya-e-nabawi-may-2023-aeb2a2e2/part-0001.jsonl",
+        "sha256": "69004f87e5bb5279c595dcd3ee49a2613e2d17ea1ed5b92d738c2550225ef78f",
+        "count": 100,
+        "bytes": 758071
+      },
+      {
+        "path": "search/ur/nawawi/maktaba-al-salam-diya-e-nabawi-may-2023-aeb2a2e2/part-0002.jsonl",
+        "sha256": "10221513bf23ff1c0b84380736be1ebb7410a50b28f44fe1738e6b64e0ec9f9c",
+        "count": 100,
+        "bytes": 684021
+      },
+      {
+        "path": "search/ur/nawawi/maktaba-al-salam-diya-e-nabawi-may-2023-aeb2a2e2/part-0003.jsonl",
+        "sha256": "8c0e77950a04a355672787204974f280e49f57e60a5d33c64ae4c4316019d6b9",
+        "count": 53,
+        "bytes": 370846
+      },
+      {
         "path": "search/vi/200-golden-hadith/pdf-c7dcc5d2a0abffdd/part-0001.jsonl",
         "sha256": "fcb31257f5e8bc3ea6891d71678c1348231d06b800b6dca29759067f321bd519",
         "count": 100,
@@ -641282,16 +641459,16 @@
   "canonical_sources_unchanged": true,
   "snapshot_equivalence_note": "Provider ID overlap links source snapshots; snapshots and occurrences are not silently merged.",
   "counterparts": {
-    "total": 115440,
-    "arabic_available": 80330,
-    "english_available": 9678,
+    "total": 115693,
+    "arabic_available": 80521,
+    "english_available": 9722,
     "arabic_external_links": 0,
     "english_external_links": 2677,
-    "exact_links": 8858,
+    "exact_links": 8902,
     "related_version_links": 329,
     "reviewed_parallel_links": 3174,
-    "unresolved": 103079,
-    "with_numbered_references": 7592,
+    "unresolved": 103288,
+    "with_numbered_references": 7624,
     "by_language": {
       "ar": {
         "total": 32267,
@@ -641351,8 +641528,10 @@
         "unresolved": 8
       },
       "ur": {
-        "total": 314,
-        "unresolved": 314
+        "total": 567,
+        "unresolved": 523,
+        "arabic_available": 191,
+        "english_available": 44
       },
       "uz": {
         "total": 9780,
@@ -641378,20 +641557,20 @@
     },
     "availability": {
       "totals": {
-        "total": 115440,
-        "arabic_text": 89099,
+        "total": 115693,
+        "arabic_text": 89290,
         "arabic_link": 9796,
-        "arabic_available": 98895,
-        "english_text": 72377,
+        "arabic_available": 99086,
+        "english_text": 72421,
         "english_link": 4051,
-        "english_available": 76428,
-        "missing_arabic": 16545,
-        "missing_english": 39012,
-        "both_text": 63743,
-        "both_available": 76406,
-        "arabic_only": 22489,
+        "english_available": 76472,
+        "missing_arabic": 16607,
+        "missing_english": 39221,
+        "both_text": 63787,
+        "both_available": 76450,
+        "arabic_only": 22636,
         "english_only": 22,
-        "neither_available": 16523
+        "neither_available": 16585
       },
       "by_language": {
         "ar": {
@@ -641571,20 +641750,20 @@
           "neither_available": 8
         },
         "ur": {
-          "total": 314,
-          "arabic_text": 0,
+          "total": 567,
+          "arabic_text": 191,
           "arabic_link": 8,
-          "arabic_available": 8,
-          "english_text": 0,
+          "arabic_available": 199,
+          "english_text": 44,
           "english_link": 12,
-          "english_available": 12,
-          "missing_arabic": 306,
-          "missing_english": 302,
-          "both_text": 0,
-          "both_available": 8,
-          "arabic_only": 0,
+          "english_available": 56,
+          "missing_arabic": 368,
+          "missing_english": 511,
+          "both_text": 44,
+          "both_available": 52,
+          "arabic_only": 147,
           "english_only": 4,
-          "neither_available": 302
+          "neither_available": 364
         },
         "uz": {
           "total": 9780,
