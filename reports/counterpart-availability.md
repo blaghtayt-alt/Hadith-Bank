@@ -2,7 +2,7 @@
 
 Generated from every registered source occurrence in this snapshot. This report is regenerated when books or reviewed language links change.
 
-**115,693 source occurrences**: Arabic text 89,290; English text 72,421; English source links 4,051.
+**115,696 source occurrences**: Arabic text 89,290; English text 72,421; English source links 4,051.
 
 Text and external-only links are counted separately. An English source link requires an internet connection and does not add searchable English quotation text to the offline bank. An unresolved alignment can still have Arabic from its original book.
 
@@ -11,7 +11,7 @@ Text and external-only links are counted separately. An English source link requ
 | Language | Occurrences | Arabic text | English text | English links | Missing Arabic | Missing English |
 |---|---:|---:|---:|---:|---:|---:|
 | ar | 32,267 | 32,267 | 32,185 | 69 | 0 | 13 |
-| bn | 255 | 0 | 0 | 4 | 251 | 251 |
+| bn | 258 | 0 | 0 | 4 | 254 | 254 |
 | bs | 3 | 0 | 0 | 0 | 3 | 3 |
 | de | 3 | 0 | 0 | 0 | 3 | 3 |
 | en | 3,684 | 0 | 3,684 | 0 | 14 | 0 |
@@ -32,7 +32,7 @@ Text and external-only links are counted separately. An English source link requ
 |---|---|---:|---:|---:|---:|---:|---:|
 | bn-hisn-islamhouse-mobile-7a1b5a04 | bn | 91 | 0 | 0 | 0 | 91 | 91 |
 | bn-islamhouse-qudsi-dbb1b453 | bn | 59 | 0 | 0 | 0 | 59 | 59 |
-| bn-islamhouse-selected-v1-ef7cff1f | bn | 23 | 0 | 0 | 0 | 23 | 23 |
+| bn-islamhouse-selected-v1-ef7cff1f | bn | 26 | 0 | 0 | 0 | 26 | 26 |
 | bn-islamhouse-selected-v2-5c737ef8 | bn | 19 | 0 | 0 | 0 | 19 | 19 |
 | bn-islamhouse-selected-v3-70259336 | bn | 19 | 0 | 0 | 0 | 19 | 19 |
 | bs-tirmidhi-karalic-v1-1999-8b62165c | bs | 3 | 0 | 0 | 0 | 3 | 3 |
