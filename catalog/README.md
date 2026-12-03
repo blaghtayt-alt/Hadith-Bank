@@ -1,6 +1,6 @@
 # All-materials catalog
 
-This public bank contains **115,696 source occurrences** in 15 languages, plus **83 preserved legacy source files**.
+This public bank contains **115,718 source occurrences** in 15 languages, plus **83 preserved legacy source files**.
 
 Counts describe source occurrences across translations and editions. They are not unique canonical Hadith totals.
 
@@ -18,8 +18,8 @@ Counts describe source occurrences across translations and editions. They are no
 | Hindi | hadeethenc | `sqlite-3b74b6c4da6dc883` | 2,314 | [Read](../browse/hi/hadeethenc/sqlite-3b74b6c4da6dc883/README.md) | [Original file](../sources/hadeethenc/snapshots/2026-11-11/raw/hi.sqlite) |
 | Bengali | hisn-al-muslim | `islamhouse-mobile-7a1b5a04` | 91 | [Read](../browse/bn/hisn-al-muslim/islamhouse-mobile-7a1b5a04/README.md) | [Original file](../materials/bn-hisn-islamhouse-mobile-7a1b5a04/source.json) |
 | Bengali | sahih-hadith-qudsi | `islamhouse-adawi-1438-dbb1b453` | 59 | [Read](../browse/bn/sahih-hadith-qudsi/islamhouse-adawi-1438-dbb1b453/README.md) | [Original file](../materials/bn-islamhouse-qudsi-dbb1b453/source.json) |
-| Bengali | selected-hadith-bengali | `islamhouse-rabwah-1433-v1-ef7cff1f` | 26 | [Read](../browse/bn/selected-hadith-bengali/islamhouse-rabwah-1433-v1-ef7cff1f/README.md) | [Original file](../materials/bn-islamhouse-selected-v1-ef7cff1f/source.json) |
-| Bengali | selected-hadith-bengali | `islamhouse-rabwah-v2-5c737ef8` | 19 | [Read](../browse/bn/selected-hadith-bengali/islamhouse-rabwah-v2-5c737ef8/README.md) | [Original file](../materials/bn-islamhouse-selected-v2-5c737ef8/source.json) |
+| Bengali | selected-hadith-bengali | `islamhouse-rabwah-1433-v1-ef7cff1f` | 29 | [Read](../browse/bn/selected-hadith-bengali/islamhouse-rabwah-1433-v1-ef7cff1f/README.md) | [Original file](../materials/bn-islamhouse-selected-v1-ef7cff1f/source.json) |
+| Bengali | selected-hadith-bengali | `islamhouse-rabwah-v2-5c737ef8` | 34 | [Read](../browse/bn/selected-hadith-bengali/islamhouse-rabwah-v2-5c737ef8/README.md) | [Original file](../materials/bn-islamhouse-selected-v2-5c737ef8/source.json) |
 | Bengali | selected-hadith-bengali | `islamhouse-rabwah-v3-second-70259336` | 19 | [Read](../browse/bn/selected-hadith-bengali/islamhouse-rabwah-v3-second-70259336/README.md) | [Original file](../materials/bn-islamhouse-selected-v3-70259336/source.json) |
 | bs | tirmidhi | `bs-karalic-first-edition-volume-1-1999` | 3 | [Read](../browse/bs/tirmidhi/bs-karalic-first-edition-volume-1-1999/README.md) | [Original file](../materials/bs-tirmidhi-karalic-v1-1999-8b62165c/source.pdf) |
 | de | nawawi | `suleyman-mobile-7bcee562` | 3 | [Read](../browse/de/nawawi/suleyman-mobile-7bcee562/README.md) | [Original file](../materials/de-suleyman-mobile-7bcee562/source.pdf) |
@@ -233,7 +233,7 @@ Counts describe source occurrences across translations and editions. They are no
 | Chinese | nasai | `iman-quran-excerpts-ae2c075` | 1 | [Read](../browse/zh-CN/nasai/iman-quran-excerpts-ae2c075/README.md) | [Original file](../materials/quran-excerpts-zh-cn-nasai/source-bundle.json) |
 | Chinese | tirmidhi | `iman-quran-excerpts-ae2c075` | 6 | [Read](../browse/zh-CN/tirmidhi/iman-quran-excerpts-ae2c075/README.md) | [Original file](../materials/quran-excerpts-zh-cn-tirmidhi/source-bundle.json) |
 | Chinese | unclassified | `iman-quran-excerpts-ae2c075` | 2 | [Read](../browse/zh-CN/unclassified/iman-quran-excerpts-ae2c075/README.md) | [Original file](../materials/quran-excerpts-zh-cn-unclassified/source-bundle.json) |
-| Urdu | hisn-al-muslim | `islamhouse-1436-71ceda4c` | 83 | [Read](../browse/ur/hisn-al-muslim/islamhouse-1436-71ceda4c/README.md) | [Original file](../materials/ur-hisn-islamhouse-1436-71ceda4c/source.json) |
+| Urdu | hisn-al-muslim | `islamhouse-1436-71ceda4c` | 87 | [Read](../browse/ur/hisn-al-muslim/islamhouse-1436-71ceda4c/README.md) | [Original file](../materials/ur-hisn-islamhouse-1436-71ceda4c/source.json) |
 | Urdu | nawawi | `maktaba-al-salam-diya-e-nabawi-may-2023-aeb2a2e2` | 253 | [Read](../browse/ur/nawawi/maktaba-al-salam-diya-e-nabawi-may-2023-aeb2a2e2/README.md) | [Original file](../materials/ur-islamhouse-diya-aeb2a2e2/source.json) |
 | Vietnamese | 200-golden-hadith | `pdf-c7dcc5d2a0abffdd` | 200 | [Read](../browse/vi/200-golden-hadith/pdf-c7dcc5d2a0abffdd/README.md) | [Original file](../attachments/attachments-vi-920394517894aea9/sources/vi/200-golden-hadith/pdf-c7dcc5d2a0abffdd/source.pdf) |
 | Vietnamese | abu-dawud | `pdf-d9b954eb26087bf4` | 84 | [Read](../browse/vi/abu-dawud/pdf-d9b954eb26087bf4/README.md) | [Original file](../attachments/attachments-vi-920394517894aea9/sources/vi/abu-dawud/pdf-d9b954eb26087bf4/source.pdf) |
@@ -290,7 +290,7 @@ Counts describe source occurrences across translations and editions. They are no
 | Classification | Source occurrences |
 | --- | ---: |
 | Ai | 2 |
-| Human | 114,529 |
+| Human | 114,551 |
 | Unknown | 1,165 |
 
 The scoped [owner source confirmation](provenance-policy.json) determines the current Human, AI and Unknown grouping. Copied old-bank source documents and their extracted quotations remain Unknown pending owner confirmation.
@@ -300,7 +300,7 @@ The scoped [owner source confirmation](provenance-policy.json) determines the cu
 | Original evidence category | Source occurrences |
 | --- | ---: |
 | `publisher_human_workflow` | 8,423 |
-| `unknown` | 75,762 |
+| `unknown` | 75,784 |
 | `human_translator_credited` | 30,642 |
 | `ai_translation` | 2 |
 | `legacy_source_history` | 867 |
