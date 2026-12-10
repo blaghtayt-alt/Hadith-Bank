@@ -2,7 +2,7 @@
 
 Generated from every registered source occurrence in this snapshot. This report is regenerated when books or reviewed language links change.
 
-**115,761 source occurrences**: Arabic text 89,293; English text 72,424; English source links 4,051.
+**115,769 source occurrences**: Arabic text 89,293; English text 72,424; English source links 4,051.
 
 Text and external-only links are counted separately. An English source link requires an internet connection and does not add searchable English quotation text to the offline bank. An unresolved alignment can still have Arabic from its original book.
 
@@ -17,7 +17,7 @@ Text and external-only links are counted separately. An English source link requ
 | en | 3,684 | 0 | 3,684 | 0 | 14 | 0 |
 | fa | 14,382 | 13,910 | 540 | 13 | 472 | 13,829 |
 | fil | 2,354 | 2,276 | 1,998 | 0 | 78 | 356 |
-| hi | 33,336 | 24,676 | 29,346 | 1,289 | 2,546 | 2,701 |
+| hi | 33,344 | 24,676 | 29,346 | 1,289 | 2,554 | 2,709 |
 | ja | 3,520 | 366 | 327 | 0 | 3,154 | 3,193 |
 | ms | 147 | 0 | 0 | 0 | 147 | 147 |
 | pt | 8 | 0 | 0 | 0 | 8 | 8 |
@@ -163,7 +163,7 @@ Text and external-only links are counted separately. An English source link requ
 | hadeethenc-zh-sqlite-a22a0e545c70b320 | zh-CN | 2,256 | 2,256 | 2,250 | 0 | 0 | 6 |
 | hadisuz-tirmidhi-uz-web | uz | 606 | 0 | 0 | 0 | 606 | 606 |
 | hi-hisn-risala-5443f762 | hi | 1 | 0 | 0 | 0 | 1 | 1 |
-| hi-hisn-risala-short80-55649737 | hi | 86 | 1 | 1 | 0 | 85 | 85 |
+| hi-hisn-risala-short80-55649737 | hi | 94 | 1 | 1 | 0 | 93 | 93 |
 | hi-islamhouse-encyclopedia-481dab05 | hi | 112 | 96 | 96 | 0 | 16 | 16 |
 | hi-islamhouse-hi300-2fc65776 | hi | 180 | 0 | 0 | 0 | 180 | 180 |
 | hi-mukhtasar-v1-4785913c | hi | 680 | 0 | 0 | 0 | 680 | 680 |
