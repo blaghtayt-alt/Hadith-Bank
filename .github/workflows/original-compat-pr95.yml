@@ -1,0 +1,86 @@
+name: Publish PR95 Original reader compatibility
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Exact release or prior-site rollback
+        type: choice
+        options: [transition, rollback]
+        required: true
+        default: transition
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hadith-bank-reader-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  package:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: ops/original-compat-pr95
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - name: Reproduce the checked site and preserve legacy data
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_MODE: ${{ inputs.mode }}
+        run: |
+          python ops/original-compat-pr95/build.py --mode "$RELEASE_MODE" --output "$RUNNER_TEMP/pr95"
+          mkdir "$RUNNER_TEMP/pr95/site"
+          tar -xf "$RUNNER_TEMP/pr95/artifact.tar" -C "$RUNNER_TEMP/pr95/site"
+      - name: Upload using the canonical Pages packager
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/pr95/site
+          retention-days: 2
+      - name: Keep the exact release measurements
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: pr95-original-compatibility
+          path: ${{ runner.temp }}/pr95/packaged.json
+          if-no-files-found: error
+          retention-days: 14
+
+  deploy:
+    needs: package
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: ops/original-compat-pr95
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - name: Confirm that the pinned public data and current reader still match
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_MODE: ${{ inputs.mode }}
+        run: python ops/original-compat-pr95/build.py --mode "$RELEASE_MODE" --check-live
+      - uses: actions/configure-pages@v5
+      - id: pages
+        uses: actions/deploy-pages@v4

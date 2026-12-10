@@ -1,6 +1,6 @@
 # All-materials catalog
 
-This public bank contains **115,761 source occurrences** in 15 languages, plus **83 preserved legacy source files**.
+This public bank contains **115,769 source occurrences** in 15 languages, plus **83 preserved legacy source files**.
 
 Counts describe source occurrences across translations and editions. They are not unique canonical Hadith totals.
 
@@ -98,7 +98,7 @@ Counts describe source occurrences across translations and editions. They are no
 | Filipino / Tagalog | hisn-al-muslim | `pdf-3e409dd7-third-edition` | 298 | [Read](../browse/fil/hisn-al-muslim/pdf-3e409dd7-third-edition/README.md) | [Original file](../materials/fil-hisn-muslim-3e409dd7/FIL-HISN-PRIVATE.pdf) |
 | Uzbek | tirmidhi | `hadisuz-tirmidhi-web-20261112` | 606 | [Read](../browse/uz/tirmidhi/hadisuz-tirmidhi-web-20261112/README.md) | [Original file](../materials/hadisuz-tirmidhi-uz-web/source-evidence.json) |
 | Hindi | hisn-al-muslim | `risala-hisn-4-0-5443f762` | 1 | [Read](../browse/hi/hisn-al-muslim/risala-hisn-4-0-5443f762/README.md) | [Original file](../materials/hi-hisn-risala-5443f762/source.json) |
-| Hindi | hisn-al-muslim | `islamhouse-hisn-hindi-80-page-55649737` | 86 | [Read](../browse/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/README.md) | [Original file](../materials/hi-hisn-risala-short80-55649737/source.json) |
+| Hindi | hisn-al-muslim | `islamhouse-hisn-hindi-80-page-55649737` | 94 | [Read](../browse/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/README.md) | [Original file](../materials/hi-hisn-risala-short80-55649737/source.json) |
 | Hindi | selected-hadith-encyclopedia | `islamhouse-hadith-encyclopedia-1446-481dab05` | 112 | [Read](../browse/hi/selected-hadith-encyclopedia/islamhouse-hadith-encyclopedia-1446-481dab05/README.md) | [Original file](../materials/hi-islamhouse-encyclopedia-481dab05/source.json) |
 | Hindi | bukhari-muslim-300 | `islamhouse-al-zulfi-2fc65776` | 180 | [Read](../browse/hi/bukhari-muslim-300/islamhouse-al-zulfi-2fc65776/README.md) | [Original file](../materials/hi-islamhouse-hi300-2fc65776/source.json) |
 | Hindi | bukhari | `hindi-mukhtasar-v1-4785913c` | 680 | [Read](../browse/hi/bukhari/hindi-mukhtasar-v1-4785913c/README.md) | [Original file](../materials/hi-mukhtasar-v1-4785913c/source.pdf) |
@@ -290,7 +290,7 @@ Counts describe source occurrences across translations and editions. They are no
 | Classification | Source occurrences |
 | --- | ---: |
 | Ai | 2 |
-| Human | 114,594 |
+| Human | 114,602 |
 | Unknown | 1,165 |
 
 The scoped [owner source confirmation](provenance-policy.json) determines the current Human, AI and Unknown grouping. Copied old-bank source documents and their extracted quotations remain Unknown pending owner confirmation.
@@ -300,7 +300,7 @@ The scoped [owner source confirmation](provenance-policy.json) determines the cu
 | Original evidence category | Source occurrences |
 | --- | ---: |
 | `publisher_human_workflow` | 8,423 |
-| `unknown` | 75,827 |
+| `unknown` | 75,835 |
 | `human_translator_credited` | 30,642 |
 | `ai_translation` | 2 |
 | `legacy_source_history` | 867 |

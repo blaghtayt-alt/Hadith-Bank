@@ -2,7 +2,7 @@
   "schema": "hadith-bank-materials-v1",
   "title": "Hadith Bank",
   "scope": "public_source_snapshots",
-  "record_count": 115761,
+  "record_count": 115769,
   "count_unit": "source narration/entry occurrences across editions; not unique canonical Hadith",
   "by_language": {
     "ar": 32267,
@@ -12,7 +12,7 @@
     "en": 3684,
     "fa": 14382,
     "fil": 2354,
-    "hi": 33336,
+    "hi": 33344,
     "ja": 3520,
     "ms": 147,
     "pt": 8,
@@ -23,14 +23,14 @@
   },
   "translation_origins": {
     "publisher_human_workflow": 8423,
-    "unknown": 75827,
+    "unknown": 75835,
     "human_translator_credited": 30642,
     "ai_translation": 2,
     "legacy_source_history": 867
   },
   "current_translation_origins": {
     "ai": 2,
-    "human": 114594,
+    "human": 114602,
     "unknown": 1165
   },
   "materials": [
@@ -615351,15 +615351,15 @@
       "language": "hi",
       "book_key": "hisn-al-muslim",
       "edition": "islamhouse-hisn-hindi-80-page-55649737",
-      "count": 86,
+      "count": 94,
       "release_status": "source_review_pending",
       "source_file": "materials/hi-hisn-risala-short80-55649737/source.json",
-      "source_sha256": "05a0343348f98ad0631ae1898aa96feaf95a4552d7d74756689b724246de6c3b",
+      "source_sha256": "7116aa9808d6a633995d7eeb477e455a5bf7eec10f3ad0c643e4727088c46949",
       "canonical_records_path": "materials/hi-hisn-risala-short80-55649737/records.json",
-      "canonical_records_sha256": "0ded2412dec1cd86d364a0b88e95756c96a232f35d8f0c8ea19d54dc3070bd7a",
+      "canonical_records_sha256": "f9e312d62503476500dc87deffeeccd777eadc17580a87eb23a964f0e373bec7",
       "source_descriptor": {
         "path": "materials/hi-hisn-risala-short80-55649737/source.json",
-        "sha256": "05a0343348f98ad0631ae1898aa96feaf95a4552d7d74756689b724246de6c3b",
+        "sha256": "7116aa9808d6a633995d7eeb477e455a5bf7eec10f3ad0c643e4727088c46949",
         "name": "हिस्नुल-मुस्लिम (क़ुरआन एवं हदीस की दुआएँ)",
         "format": "json",
         "url": "https://d1.islamhouse.com/data/hi/ih_books/single/risala_hi_hisn.pdf"
@@ -615381,8 +615381,8 @@
       "supporting_files": [
         {
           "path": "sources/reader-groups/hi-hisn-risala-short80-55649737.json",
-          "sha256": "a0331f14b159092f06b8a714347b298d392a0e3e1786aad37518a27ee4d56e89",
-          "size_bytes": 168807
+          "sha256": "cd0472ef736b35dc3bf10bad3b4f3fdfca987a895826099e518c5b5d5a70d045",
+          "size_bytes": 188988
         }
       ],
       "source_name": "हिस्नुल-मुस्लिम (क़ुरआन एवं हदीस की दुआएँ)",
@@ -633354,8 +633354,8 @@
   },
   "search": {
     "records_path": "search/records.jsonl",
-    "records_sha256": "b5b9b83d4ec357e6747867ad4052c456f164871824d6600584abab17c11d05c0",
-    "count": 115761,
+    "records_sha256": "02ff0bc2eadac7c277ee1682b09f77a20130f83b7793ef4271a62708cb3be692",
+    "count": 115769,
     "shards": [
       {
         "path": "search/ja/hadeethenc/sqlite-a81da9af28f854f6/part-0001.jsonl",
@@ -638975,9 +638975,9 @@
       },
       {
         "path": "search/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/part-0001.jsonl",
-        "sha256": "2f8efe1c3616aadd3242e609a28e66c0bebc54a0d00b72d043e779f48631d31d",
-        "count": 86,
-        "bytes": 502517
+        "sha256": "fa6a6d25ca5feab1aeab613cdf5b39b577c17331180ff49c707a6bb3c7c66dc4",
+        "count": 94,
+        "bytes": 557270
       },
       {
         "path": "search/hi/selected-hadith-encyclopedia/islamhouse-hadith-encyclopedia-1446-481dab05/part-0001.jsonl",
@@ -641465,7 +641465,7 @@
   "canonical_sources_unchanged": true,
   "snapshot_equivalence_note": "Provider ID overlap links source snapshots; snapshots and occurrences are not silently merged.",
   "counterparts": {
-    "total": 115761,
+    "total": 115769,
     "arabic_available": 80524,
     "english_available": 9725,
     "arabic_external_links": 0,
@@ -641473,7 +641473,7 @@
     "exact_links": 8905,
     "related_version_links": 329,
     "reviewed_parallel_links": 3174,
-    "unresolved": 103353,
+    "unresolved": 103361,
     "with_numbered_references": 7627,
     "by_language": {
       "ar": {
@@ -641513,10 +641513,10 @@
         "unresolved": 356
       },
       "hi": {
-        "total": 33336,
+        "total": 33344,
         "arabic_available": 24676,
         "english_available": 2501,
-        "unresolved": 30835
+        "unresolved": 30843
       },
       "ja": {
         "total": 3520,
@@ -641563,20 +641563,20 @@
     },
     "availability": {
       "totals": {
-        "total": 115761,
+        "total": 115769,
         "arabic_text": 89293,
         "arabic_link": 9796,
         "arabic_available": 99089,
         "english_text": 72424,
         "english_link": 4051,
         "english_available": 76475,
-        "missing_arabic": 16672,
-        "missing_english": 39286,
+        "missing_arabic": 16680,
+        "missing_english": 39294,
         "both_text": 63790,
         "both_available": 76453,
         "arabic_only": 22636,
         "english_only": 22,
-        "neither_available": 16650
+        "neither_available": 16658
       },
       "by_language": {
         "ar": {
@@ -641692,20 +641692,20 @@
           "neither_available": 78
         },
         "hi": {
-          "total": 33336,
+          "total": 33344,
           "arabic_text": 24676,
           "arabic_link": 6114,
           "arabic_available": 30790,
           "english_text": 29346,
           "english_link": 1289,
           "english_available": 30635,
-          "missing_arabic": 2546,
-          "missing_english": 2701,
+          "missing_arabic": 2554,
+          "missing_english": 2709,
           "both_text": 24396,
           "both_available": 30631,
           "arabic_only": 159,
           "english_only": 4,
-          "neither_available": 2542
+          "neither_available": 2550
         },
         "ja": {
           "total": 3520,
