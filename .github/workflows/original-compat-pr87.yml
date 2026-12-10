@@ -1,4 +1,4 @@
-name: Verify the PR92 Original rollback archive
+name: Verify the PR93 Original rollback archive
 
 on:
   workflow_dispatch:
@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   verify:
-    if: github.repository == 'blaghtayt-alt/Hadith-Bank' && github.ref == 'refs/heads/ops/pr92-rollback-rehearsal-20261204' && inputs.mode == 'rollback'
+    if: github.repository == 'blaghtayt-alt/Hadith-Bank' && github.ref == 'refs/heads/ops/pr93-rollback-rehearsal-20261210' && inputs.mode == 'rollback'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -23,15 +23,15 @@ jobs:
         with:
           ref: ${{ github.sha }}
           persist-credentials: false
-          sparse-checkout: ops/pr92-rollback-probe
+          sparse-checkout: ops/pr93-rollback-probe
       - uses: actions/setup-python@v7
         with:
           python-version: '3.13'
       - name: Verify the Release asset and the exact inner tar
-        run: python ops/pr92-rollback-probe/verify.py "$RUNNER_TEMP/verified-pr92-original"
+        run: python ops/pr93-rollback-probe/verify.py "$RUNNER_TEMP/verified-pr93-original"
       - uses: actions/upload-artifact@v7.0.2
         with:
-          name: pr92-rollback-runner-receipt
-          path: ${{ runner.temp }}/verified-pr92-original/runner-receipt.json
+          name: pr93-rollback-runner-receipt
+          path: ${{ runner.temp }}/verified-pr93-original/runner-receipt.json
           if-no-files-found: error
           retention-days: 14
