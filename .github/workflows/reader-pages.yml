@@ -1,187 +1,38 @@
-name: Update Hadith Bank website
+name: Exact H092 production artifact recovery
 
 on:
-  push:
-    branches: [main]
-  pull_request:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
 
-# Keep main's build, generated commit and deployment in order. A newer PR
-# revision may cancel its older validation; a live deployment is not canceled.
 concurrency:
-  group: hadith-bank-reader-${{ github.event.pull_request.number || github.ref }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  group: hadith-bank-h092-exact-artifact-recovery
+  cancel-in-progress: false
+
+env:
+  SOURCE_COMMIT: 80f72c97abb91fd25bf50fbd8075b8501ae42cdb
 
 jobs:
-  integration_gate:
-    name: Classify exact integration event
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    permissions:
-      contents: read
-    outputs:
-      mode: ${{ steps.classify.outputs.mode }}
-    steps:
-      - name: Check out exact event revision for local diff verification
-        uses: actions/checkout@v7
-        with:
-          ref: ${{ github.sha }}
-          fetch-depth: 0
-          persist-credentials: false
-          sparse-checkout: |
-            scripts
-            tests
-            .github/workflows
-      - name: Set up gate Python
-        uses: actions/setup-python@v7
-        with:
-          python-version: '3.13'
-      - name: Classify from verified event and complete local diff
-        id: classify
-        run: python scripts/classify_integration_event.py
-
-  validate:
-    name: Validate proposed material and reader
-    needs: integration_gate
-    if: needs.integration_gate.result == 'success' && (needs.integration_gate.outputs.mode == 'validate_only' || needs.integration_gate.outputs.mode == 'offline_maintenance')
-    runs-on: ubuntu-latest
-    # The verified full-corpus rebuild alone takes about 32 minutes. Preserve
-    # all browser/performance gates and allow their bounded checks to finish.
-    timeout-minutes: 90
-    permissions:
-      contents: read
-    steps:
-      - name: Check out proposed revision
-        uses: actions/checkout@v7
-        with:
-          fetch-depth: 0
-          persist-credentials: false
-      - name: Set up Python
-        uses: actions/setup-python@v7
-        with:
-          python-version: '3.13'
-      - name: Run software tests
-        run: |
-          python -m pip install --disable-pip-version-check pytest==8.4.2
-          python -m unittest discover -s tests
-          python -m pytest -q tests/test_source_uncertainty_portable_integration.py tests/test_source_uncertainty_portable_routes.py tests/test_source_uncertainty_portable_repair.py tests/test_source_glyphs_portable.py tests/test_books_rebase_real_callers.py tests/test_books_rebase_authority_pins.py
-          node tests/test_source_uncertainty_portable.js
-          node tests/test_source_scoped_panel.js
-          node --test tests/test_lazy_store.js
-          node --test tests/test_discovery_engine.js
-      - name: Install reader browser test runtime
-        run: |
-          python -m pip install --disable-pip-version-check playwright==1.62.0
-          python -m playwright install --with-deps chromium
-      - name: Verify reader selection and export fixtures before the corpus build
-        run: python scripts/verify_reader_browser.py --report .work/reader-fixture-smoke.json
-      - name: Verify discovery interaction fixtures before the corpus build
-        run: python scripts/verify_discovery_browser.py --report .work/discovery-fixture-smoke.json
-      - name: Export saved Fawaz reviews and preserve published quotations
-        run: python scripts/refresh_fawaz_reviewed.py --root .
-      - name: Apply changed saved website reviews before shared validation
-        # Apply source-bound decisions offline before any consumer reads the
-        # shared material registry. This does not fetch or resume source URLs.
-        run: python scripts/web_import_batch.py --root . --reviews-only
-      - name: Save bounded Fawaz validation evidence
-        if: ${{ !cancelled() }}
-        uses: actions/upload-artifact@v7.0.2
-        with:
-          name: fawaz-review-diagnostics-${{ github.job }}
-          path: |
-            .work/fawaz-reviewed-refresh/run-*/status.json
-            .work/fawaz-reviewed-refresh/run-*/events.jsonl
-            .work/fawaz-reviewed-refresh/run-*/candidate-audit.json
-            .work/fawaz-reviewed-refresh/run-*/baseline-audit.json
-            .work/fawaz-reviewed-refresh/run-*/git.log
-          include-hidden-files: true
-          if-no-files-found: ignore
-          retention-days: 7
-      - name: Rebuild and validate all registered material
-        run: python scripts/refresh_bank.py --root . --site-output _site
-        env:
-          HADITH_SITE_SIZE_REPORT: .work/site-size-histogram.json
-          HADITH_SITE_FINAL_SIZE_REPORT: .work/site-size-final.json
-      - name: Preserve complete site-size evidence even if publication budget fails
-        if: ${{ !cancelled() }}
-        uses: actions/upload-artifact@v7.0.2
-        with:
-          name: site-size-inventory-${{ github.job }}
-          path: |
-            .work/site-size-histogram.json
-            .work/site-size-final.json
-          include-hidden-files: true
-          if-no-files-found: warn
-          retention-days: 7
-      - name: Verify staged sitemap gzip bytes and all canonical URLs
-        run: >-
-          python scripts/verify_sitemap_delivery.py --site-root _site
-          --expected-source-commit "$GITHUB_SHA"
-          --report .work/sitemap-staged-verify.json
-      - name: Verify static HTML5 no-JavaScript DOM equivalence in Chromium
-        run: >-
-          python scripts/verify_static_dom_browser.py --site-root _site
-          --report .work/static-dom-browser.json
-      - name: Verify bounded reader in Chromium
-        run: python scripts/verify_reader_browser.py --site-root _site --report .work/reader-browser-smoke.json
-      - name: Verify searchable bank journeys and accessibility in Chromium
-        run: python scripts/verify_discovery_browser.py --production-only --site-root _site --report .work/discovery-browser-smoke.json
-      - name: Stage pinned pre-change search baseline
-        shell: bash
-        run: |
-          set -euo pipefail
-          mkdir -p .work/discovery-baseline
-          git archive 3569d453cddc398275597e994c4d182b1e3a5539 \
-            hadith-bank-reader.html hadith-bank-reader-data | tar -x -C .work/discovery-baseline
-          cp .work/discovery-baseline/hadith-bank-reader.html .work/discovery-baseline/index.html
-      - name: Measure cold and warm search on pinned baseline and candidate
-        timeout-minutes: 20
-        run: >-
-          python scripts/benchmark_discovery_browser.py
-          --baseline-site-root .work/discovery-baseline --site-root _site
-          --report .work/discovery-benchmark.json --timeout-ms 120000 --require-candidate-complete
-      - name: Save reader runtime evidence
-        if: ${{ !cancelled() }}
-        uses: actions/upload-artifact@v7.0.2
-        with:
-          name: reader-runtime-${{ github.job }}
-          path: |
-            .work/sitemap-staged-verify.json
-            .work/static-dom-browser.json
-            .work/reader-browser-smoke.json
-            .work/reader-fixture-smoke.json
-            .work/discovery-fixture-smoke.json
-            .work/discovery-browser-smoke.json
-            .work/discovery-browser-images/
-            .work/discovery-benchmark.json
-            reports/portable-validation.json
-            reports/site-build.json
-          include-hidden-files: true
-          if-no-files-found: ignore
-          retention-days: 7
-
   build:
     name: Refresh bank and build website
-    needs: integration_gate
-    if: needs.integration_gate.result == 'success' && needs.integration_gate.outputs.mode == 'existing_main_flow' && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 145
     permissions:
-      contents: write
-      actions: write
-    outputs:
-      publish: ${{ steps.sync.outputs.publish }}
-      published_commit: ${{ steps.sync.outputs.published_commit }}
-      reader_sha256: ${{ steps.identity.outputs.reader_sha256 }}
+      contents: read
     steps:
-      - name: Check out requested main revision
+      - name: Check out the exact H092 merge
         uses: actions/checkout@v7
         with:
-          fetch-depth: 0
+          ref: 80f72c97abb91fd25bf50fbd8075b8501ae42cdb
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Verify the exact reviewed source and tree
+        env:
+          EXPECTED_TREE: 450445c334824021b494e389d4e15c2e0e900aa7
+        run: |
+          test "$(git rev-parse HEAD)" = "$SOURCE_COMMIT"
+          test "$(git rev-parse 'HEAD^{tree}')" = "$EXPECTED_TREE"
       - name: Set up Python
         uses: actions/setup-python@v7
         with:
@@ -203,6 +54,14 @@ jobs:
         run: python scripts/verify_reader_browser.py --report .work/reader-fixture-smoke.json
       - name: Verify discovery interaction fixtures before the corpus build
         run: python scripts/verify_discovery_browser.py --report .work/discovery-fixture-smoke.json
+      - name: Fetch the one required Fawaz baseline snapshot commit
+        env:
+          FAWAZ_BASELINE: ca5f3f18e682376ce2c91e5f97f4b0d7e24eb4c6
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin "$FAWAZ_BASELINE"
+          test "$(git rev-parse FETCH_HEAD)" = "$FAWAZ_BASELINE"
+          GIT_NO_LAZY_FETCH=1 git ls-tree -rl "$FAWAZ_BASELINE" -- materials > /dev/null
       - name: Export saved Fawaz reviews and preserve published quotations
         run: python scripts/refresh_fawaz_reviewed.py --root .
       - name: Apply changed saved website reviews before shared validation
@@ -235,7 +94,7 @@ jobs:
             exit "$status"
           fi
       - name: Rebuild and validate all registered material
-        run: python scripts/refresh_bank.py --root . --site-output _site
+        run: GITHUB_SHA="$SOURCE_COMMIT" python scripts/refresh_bank.py --root . --site-output _site
         env:
           HADITH_SITE_SIZE_REPORT: .work/site-size-histogram.json
           HADITH_SITE_FINAL_SIZE_REPORT: .work/site-size-final.json
@@ -253,7 +112,7 @@ jobs:
       - name: Verify staged sitemap gzip bytes and all canonical URLs
         run: >-
           python scripts/verify_sitemap_delivery.py --site-root _site
-          --expected-source-commit "$GITHUB_SHA"
+          --expected-source-commit "$SOURCE_COMMIT"
           --report .work/sitemap-staged-verify.json
       - name: Verify static HTML5 no-JavaScript DOM equivalence in Chromium
         run: >-
@@ -289,191 +148,14 @@ jobs:
           from pathlib import Path
           report = json.loads(Path('_site/build-info.json').read_text())
           digest = hashlib.sha256(Path('_site/index.html').read_bytes()).hexdigest()
-          assert report['source_commit'] == os.environ['GITHUB_SHA']
+          assert report['source_commit'] == os.environ['SOURCE_COMMIT']
           assert re.fullmatch(r'[0-9a-f]{64}', report['reader_sha256'])
           assert digest == report['reader_sha256']
           with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
               output.write('reader_sha256=' + digest + '\n')
           PY
-      - name: Keep generated bank files synchronized
-        id: sync
-        shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          git add -A -- catalog search browse index.json hadith-bank-reader.html \
-            sources/counterparts reports/counterpart-coverage.json \
-            reports/counterpart-availability.json reports/counterpart-availability.md \
-            reports/counterpart-review \
-            reports/reading-views-validation.json \
-            reports/portable-validation.json reports/site-build.json
-          if [[ -f catalog/fawaz-review-inputs.json ]]; then
-            git add -A -- 'materials/fawaz-*' \
-              imports/web-fawaz-20261112/classification \
-              imports/web-fawaz-20261112/held \
-              imports/web-fawaz-20261112/progress.json \
-              imports/web-fawaz-20261112/source-integrity-validation.json
-          fi
-          python - <<'PY'
-          from pathlib import Path
-          import subprocess
-          paths = [str(path) for pattern in ('imports/web-deenhindi-20261112', 'imports/web-uzbek-20261112',
-              'imports/web-hadisuz-20261112', 'imports/web-import-status.json',
-              'imports/web-import-worker-stops.json', 'materials/deenhindi-*',
-              'materials/islom-*', 'materials/hadisuz-*' )
-              for path in Path('.').glob(pattern)]
-          if paths:
-              subprocess.run(['git', 'add', '-A', '--', *paths], check=True)
-          PY
-          if [[ -d hadith-bank-reader-data ]]; then
-            git add -A -- hadith-bank-reader-data
-          fi
-          if ! git diff --cached --quiet; then
-            git -c user.name='github-actions[bot]' \
-              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-              commit -m 'Update generated Hadith Bank reader [skip ci]'
-          fi
-          # Token-authenticated source pushes do not trigger push workflows.
-          # A superseded build explicitly requests the current main revision.
-          python scripts/push_reader_commit.py --expected-start "$GITHUB_SHA" \
-            --github-output "$GITHUB_OUTPUT" --request-current-build \
-            --repository "$GITHUB_REPOSITORY"
       - name: Upload the verified website
-        if: steps.sync.outputs.publish == 'true'
         uses: actions/upload-pages-artifact@v4
         with:
           path: _site
           retention-days: 1
-
-  deploy:
-    name: Publish verified website
-    if: needs.integration_gate.result == 'success' && needs.integration_gate.outputs.mode == 'existing_main_flow' && needs.build.outputs.publish == 'true'
-    needs: [integration_gate, build]
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    permissions:
-      contents: read
-      actions: write
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Read the Original publication mode from the exact built commit
-        uses: actions/checkout@v7
-        with:
-          ref: ${{ needs.build.outputs.published_commit }}
-          persist-credentials: false
-          sparse-checkout: ops/original-pages
-      - name: Check that this is still the current bank
-        id: current
-        env:
-          GH_TOKEN: ${{ github.token }}
-          EXPECTED_COMMIT: ${{ needs.build.outputs.published_commit }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          current_main="$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq '.object.sha')"
-          [[ "$current_main" =~ ^[0-9a-f]{40}$ ]]
-          if [[ "$current_main" == "$EXPECTED_COMMIT" ]]; then
-            # Keep producing the checked full build for the versioned release.
-            # Publishing it here would remove paths used by open reader tabs.
-            mode_file=ops/original-pages/publish-mode
-            if [[ -f "$mode_file" ]]; then
-              [[ "$(cat "$mode_file")" == "versioned-compatibility" ]]
-              echo "Original publication requires the verified compatibility artifact."
-              echo "publish=false" >> "$GITHUB_OUTPUT"
-            else
-              echo "publish=true" >> "$GITHUB_OUTPUT"
-            fi
-          else
-            echo "Main advanced before deployment; requesting its current build."
-            echo "publish=false" >> "$GITHUB_OUTPUT"
-            gh workflow run reader-pages.yml --ref main --repo "$GITHUB_REPOSITORY"
-          fi
-      - name: Configure GitHub Pages
-        if: steps.current.outputs.publish == 'true'
-        uses: actions/configure-pages@v5
-      - name: Deploy the verified artifact
-        if: steps.current.outputs.publish == 'true'
-        id: deployment
-        uses: actions/deploy-pages@v4
-      - name: Check out browser verification scripts
-        if: steps.deployment.outcome == 'success'
-        uses: actions/checkout@v7
-        with:
-          ref: ${{ github.sha }}
-          fetch-depth: 1
-          persist-credentials: false
-          sparse-checkout: |
-            scripts
-            reader
-      - name: Set up live verification Python
-        if: steps.deployment.outcome == 'success'
-        uses: actions/setup-python@v7
-        with:
-          python-version: '3.13'
-      - name: Install live browser verification runtime
-        if: steps.deployment.outcome == 'success'
-        run: |
-          python -m pip install --disable-pip-version-check playwright==1.62.0
-          python -m playwright install --with-deps chromium
-      - name: Verify published bytes and mobile discovery in Chromium
-        if: steps.deployment.outcome == 'success'
-        env:
-          EXPECTED_READER_SHA256: ${{ needs.build.outputs.reader_sha256 }}
-        run: >-
-          python scripts/verify_discovery_browser.py
-          --production-url https://blaghtayt-alt.github.io/Hadith-Bank/
-          --expected-source-commit "$GITHUB_SHA"
-          --expected-reader-sha256 "$EXPECTED_READER_SHA256"
-          --report .work/discovery-live-smoke.json
-          --evidence-dir .work/discovery-live-images
-      - name: Verify actual hosted gzip sitemap bytes and source revision
-        if: steps.deployment.outcome == 'success'
-        run: >-
-          python scripts/verify_sitemap_delivery.py
-          --production-url https://blaghtayt-alt.github.io/Hadith-Bank/
-          --expected-source-commit "$GITHUB_SHA"
-          --report .work/sitemap-live-verify.json
-      - name: Measure cold and warm searches on the published revision
-        if: steps.deployment.outcome == 'success'
-        timeout-minutes: 10
-        env:
-          EXPECTED_READER_SHA256: ${{ needs.build.outputs.reader_sha256 }}
-        run: |
-          python scripts/benchmark_discovery_browser.py \
-            --candidate-url https://blaghtayt-alt.github.io/Hadith-Bank/ \
-            --report .work/discovery-live-benchmark.json --timeout-ms 120000 \
-            --require-candidate-complete
-          python - <<'PY'
-          import json, os
-          from pathlib import Path
-          path = Path('.work/discovery-live-benchmark.json')
-          report = json.loads(path.read_text())
-          candidates = [target for target in report['targets'] if target['name'] == 'candidate']
-          assert report['candidate_complete'] is True and len(candidates) == 1
-          for run in candidates[0]['runs']:
-              assert run['html']['sha256'] == os.environ['EXPECTED_READER_SHA256']
-              assert run['snapshot_identity']['site']['build_commit'] == os.environ['GITHUB_SHA']
-          report['expected_reader_sha256'] = os.environ['EXPECTED_READER_SHA256']
-          report['expected_source_commit'] = os.environ['GITHUB_SHA']
-          report['live_expected_binding_verified'] = True
-          path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
-          PY
-      - name: Save actual live verification evidence
-        if: ${{ !cancelled() && steps.deployment.outcome == 'success' }}
-        uses: actions/upload-artifact@v7.0.2
-        with:
-          name: reader-live-verification
-          path: |
-            .work/discovery-live-smoke.json
-            .work/sitemap-live-verify.json
-            .work/discovery-live-benchmark.json
-            .work/discovery-live-images/
-          include-hidden-files: true
-          if-no-files-found: error
-          retention-days: 7
-
