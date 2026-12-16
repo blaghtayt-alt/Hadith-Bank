@@ -2,7 +2,7 @@
 
 Generated from every registered source occurrence in this snapshot. This report is regenerated when books or reviewed language links change.
 
-**115,927 source occurrences**: Arabic text 89,293; English text 72,424; English source links 4,051.
+**115,942 source occurrences**: Arabic text 89,300; English text 72,424; English source links 4,051.
 
 Text and external-only links are counted separately. An English source link requires an internet connection and does not add searchable English quotation text to the offline bank. An unresolved alignment can still have Arabic from its original book.
 
@@ -10,8 +10,8 @@ Text and external-only links are counted separately. An English source link requ
 
 | Language | Occurrences | Arabic text | English text | English links | Missing Arabic | Missing English |
 |---|---:|---:|---:|---:|---:|---:|
-| ar | 32,267 | 32,267 | 32,185 | 69 | 0 | 13 |
-| bn | 456 | 0 | 0 | 4 | 452 | 452 |
+| ar | 32,274 | 32,274 | 32,185 | 69 | 0 | 20 |
+| bn | 464 | 0 | 0 | 4 | 460 | 460 |
 | bs | 3 | 0 | 0 | 0 | 3 | 3 |
 | de | 3 | 0 | 0 | 0 | 3 | 3 |
 | en | 3,684 | 0 | 3,684 | 0 | 14 | 0 |
@@ -30,7 +30,8 @@ Text and external-only links are counted separately. An English source link requ
 
 | Source edition | Language | Occurrences | Arabic text | English text | English links | Missing Arabic | Missing English |
 |---|---|---:|---:|---:|---:|---:|---:|
-| bn-hisn-islamhouse-mobile-7a1b5a04 | bn | 250 | 0 | 0 | 0 | 250 | 250 |
+| ar-hisn-binwahaf-source-references | ar | 7 | 7 | 0 | 0 | 0 | 7 |
+| bn-hisn-islamhouse-mobile-7a1b5a04 | bn | 258 | 0 | 0 | 0 | 258 | 258 |
 | bn-islamhouse-qudsi-dbb1b453 | bn | 69 | 0 | 0 | 0 | 69 | 69 |
 | bn-islamhouse-selected-v1-ef7cff1f | bn | 38 | 0 | 0 | 0 | 38 | 38 |
 | bn-islamhouse-selected-v2-5c737ef8 | bn | 34 | 0 | 0 | 0 | 34 | 34 |

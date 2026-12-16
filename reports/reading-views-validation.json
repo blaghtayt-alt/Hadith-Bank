@@ -1,8 +1,8 @@
 {
   "schema": "hadith-bank-reading-views-validation-v1",
   "status": "passed",
-  "records_compared": 115927,
-  "unique_occurrence_ids": 115927,
+  "records_compared": 115942,
+  "unique_occurrence_ids": 115942,
   "source_record_files": [
     {
       "path": "languages/ja/books/hadeethenc/editions/sqlite-a81da9af28f854f6/records.jsonl",
@@ -41,9 +41,16 @@
       "arabic_and_translation_equal": true
     },
     {
+      "path": "materials/ar-hisn-binwahaf-source-references/records.json",
+      "sha256": "b0bca846fcefbda33cc216726f8aa753080cd9a076d25c46e01be624ba6972cd",
+      "records": 7,
+      "arabic_and_translation_equal": true,
+      "publication_manifest": "materials/ar-hisn-binwahaf-source-references/manifest.json"
+    },
+    {
       "path": "materials/bn-hisn-islamhouse-mobile-7a1b5a04/records.json",
-      "sha256": "474a0082250a227bf2cd0c9671b6fe2d4f2a8a84dfa7c981027370c35613b32c",
-      "records": 250,
+      "sha256": "2f281e3899a90ba7e4192d6551d6a3225b230b0d25d332e0dcc557994405e867",
+      "records": 258,
       "arabic_and_translation_equal": true,
       "publication_manifest": "materials/bn-hisn-islamhouse-mobile-7a1b5a04/manifest.json"
     },
@@ -1917,23 +1924,23 @@
       "publication_manifest": "materials/zh-muwatta-shaybani-yu-2000-docx/manifest.json"
     }
   ],
-  "source_assets_hashed": 274,
+  "source_assets_hashed": 275,
   "canonical_sources_unchanged": true,
   "text_normalization": "none in stored/display values",
   "translation_origins": {
     "publisher_human_workflow": 8423,
-    "unknown": 75993,
+    "unknown": 76008,
     "human_translator_credited": 30642,
     "ai_translation": 2,
     "legacy_source_history": 867
   },
-  "search_sha256": "b4b930fa58cf5363c0c09747106374cfb6c0c333f05e5b77f88d16321791996d",
+  "search_sha256": "07ef9eacd15af09c60e0d39cc226d79f06154b1af96cc546368a5cdf5866dd16",
   "current_translation_origins": {
     "ai": 2,
-    "human": 114760,
+    "human": 114775,
     "unknown": 1165
   },
-  "shards": 1351,
+  "shards": 1352,
   "review_status_promoted": false,
   "provenance_note": "Translation process evidence is scoped separately from exact-record AI-origin and bank QC."
 }

@@ -2,11 +2,11 @@
   "schema": "hadith-bank-materials-v1",
   "title": "Hadith Bank",
   "scope": "public_source_snapshots",
-  "record_count": 115927,
+  "record_count": 115942,
   "count_unit": "source narration/entry occurrences across editions; not unique canonical Hadith",
   "by_language": {
-    "ar": 32267,
-    "bn": 456,
+    "ar": 32274,
+    "bn": 464,
     "bs": 3,
     "de": 3,
     "en": 3684,
@@ -23,14 +23,14 @@
   },
   "translation_origins": {
     "publisher_human_workflow": 8423,
-    "unknown": 75993,
+    "unknown": 76008,
     "human_translator_credited": 30642,
     "ai_translation": 2,
     "legacy_source_history": 867
   },
   "current_translation_origins": {
     "ai": 2,
-    "human": 114760,
+    "human": 114775,
     "unknown": 1165
   },
   "materials": [
@@ -305,19 +305,75 @@
       }
     },
     {
+      "dataset_id": "ar-hisn-binwahaf-source-references",
+      "language": "ar",
+      "book_key": "hisn-al-muslim",
+      "edition": "binwahaf-arabic-hisn-source-references",
+      "count": 7,
+      "release_status": "source_imported",
+      "source_file": "materials/ar-hisn-binwahaf-source-references/source.json",
+      "source_sha256": "96231ef284787b5b6c29ac71e13bb088b2b355bee8994a35dfd9030f050f4471",
+      "canonical_records_path": "materials/ar-hisn-binwahaf-source-references/records.json",
+      "canonical_records_sha256": "b0bca846fcefbda33cc216726f8aa753080cd9a076d25c46e01be624ba6972cd",
+      "source_descriptor": {
+        "path": "materials/ar-hisn-binwahaf-source-references/source.json",
+        "sha256": "96231ef284787b5b6c29ac71e13bb088b2b355bee8994a35dfd9030f050f4471",
+        "name": "حصن المسلم من أذكار الكتاب والسنة",
+        "format": "json",
+        "url": "https://binwahaf.com/ar/audio-book-series/897/"
+      },
+      "adapter": "records-v1",
+      "manifest_path": "materials/ar-hisn-binwahaf-source-references/manifest.json",
+      "publication": {
+        "visibility": "public",
+        "status": "published_source_import",
+        "authorized": true,
+        "decision": "owner_requested_public_source_import",
+        "decision_date_japan": "2026-12-16",
+        "manifest_path": "materials/ar-hisn-binwahaf-source-references/manifest.json",
+        "independent_qc_asserted": false,
+        "rights_clearance_asserted": false
+      },
+      "available_locally": true,
+      "public_text_published": true,
+      "source_name": "حصن المسلم من أذكار الكتاب والسنة",
+      "translation_provenance": {
+        "origin": "unknown",
+        "label": "Translation origin not established",
+        "basis": "No source-specific translation provenance supplied",
+        "human_involvement": "not_established",
+        "ai_translation": "unknown",
+        "evidence_ids": [],
+        "scope_note": "Original source metadata is preserved; current translation classification follows the recorded provenance evidence and owner policy.",
+        "policy_path": null,
+        "current_policy": {
+          "classification": "human",
+          "basis": "explicit_owner_default_for_new_books_unless_source_declares_otherwise",
+          "decision_date_japan": "2026-11-11",
+          "policy_path": "catalog/provenance-policy.json"
+        }
+      },
+      "current_translation_policy": {
+        "classification": "human",
+        "basis": "explicit_owner_default_for_new_books_unless_source_declares_otherwise",
+        "decision_date_japan": "2026-11-11",
+        "policy_path": "catalog/provenance-policy.json"
+      }
+    },
+    {
       "dataset_id": "bn-hisn-islamhouse-mobile-7a1b5a04",
       "language": "bn",
       "book_key": "hisn-al-muslim",
       "edition": "islamhouse-mobile-7a1b5a04",
-      "count": 250,
+      "count": 258,
       "release_status": "source_review_pending",
       "source_file": "materials/bn-hisn-islamhouse-mobile-7a1b5a04/source.json",
-      "source_sha256": "c60e1ec45970b1b17330c51c96348ae25087a45c5daa41fcaab573a1152eff6b",
+      "source_sha256": "0d4718feaa6ed74a356dd20addfdbc6c652a7a2cb50fd6bd31ab28ce23561b02",
       "canonical_records_path": "materials/bn-hisn-islamhouse-mobile-7a1b5a04/records.json",
-      "canonical_records_sha256": "474a0082250a227bf2cd0c9671b6fe2d4f2a8a84dfa7c981027370c35613b32c",
+      "canonical_records_sha256": "2f281e3899a90ba7e4192d6551d6a3225b230b0d25d332e0dcc557994405e867",
       "source_descriptor": {
         "path": "materials/bn-hisn-islamhouse-mobile-7a1b5a04/source.json",
-        "sha256": "c60e1ec45970b1b17330c51c96348ae25087a45c5daa41fcaab573a1152eff6b",
+        "sha256": "0d4718feaa6ed74a356dd20addfdbc6c652a7a2cb50fd6bd31ab28ce23561b02",
         "name": "হিসনুল মুসলিম [মুসলিমের দুর্গ]",
         "format": "json",
         "url": "https://islamhouse.com/1588"
@@ -339,8 +395,8 @@
       "supporting_files": [
         {
           "path": "sources/reader-groups/bn-hisn-islamhouse-mobile-7a1b5a04.json",
-          "sha256": "daac8029551d240cd04a1dc0920588fde8ea2cc630bfc35411720a9b6b510868",
-          "size_bytes": 586834
+          "sha256": "0233ad6ab1983a331b2ebc2500ead21d5809641ecf262e0aaaa71cb1e727a8b9",
+          "size_bytes": 602037
         }
       ],
       "source_name": "হিসনুল মুসলিম [মুসলিমের দুর্গ]",
@@ -633354,8 +633410,8 @@
   },
   "search": {
     "records_path": "search/records.jsonl",
-    "records_sha256": "b4b930fa58cf5363c0c09747106374cfb6c0c333f05e5b77f88d16321791996d",
-    "count": 115927,
+    "records_sha256": "07ef9eacd15af09c60e0d39cc226d79f06154b1af96cc546368a5cdf5866dd16",
+    "count": 115942,
     "shards": [
       {
         "path": "search/ja/hadeethenc/sqlite-a81da9af28f854f6/part-0001.jsonl",
@@ -633886,22 +633942,28 @@
         "bytes": 283539
       },
       {
+        "path": "search/ar/hisn-al-muslim/binwahaf-arabic-hisn-source-references/part-0001.jsonl",
+        "sha256": "79313bbd4ed55156a70dcb1dd5403c719141f414612ce3b65a36b82cdf4a56da",
+        "count": 7,
+        "bytes": 31342
+      },
+      {
         "path": "search/bn/hisn-al-muslim/islamhouse-mobile-7a1b5a04/part-0001.jsonl",
-        "sha256": "5cb34542c7088ae5cdff4c4e0633ef9480565bd507589e31c060394640b4ec4d",
+        "sha256": "3300c3d9745d77d23ca849b991760761cde2b2968a0d3c5c142a9dc3c7ad57ae",
         "count": 100,
         "bytes": 597578
       },
       {
         "path": "search/bn/hisn-al-muslim/islamhouse-mobile-7a1b5a04/part-0002.jsonl",
-        "sha256": "7ee69e32951432c2ee1f7d32df4cf89f713e8b5b3cb2627a9079724d245bfc68",
+        "sha256": "abaccf6c8ee9fdef48a311fc2766319686eed602006f286648b6d9dc085cb9ed",
         "count": 100,
         "bytes": 745962
       },
       {
         "path": "search/bn/hisn-al-muslim/islamhouse-mobile-7a1b5a04/part-0003.jsonl",
-        "sha256": "064ab91ec50972ac47a4c0d8a8362cc11aa816b60f69b5121ded1c3143770d55",
-        "count": 50,
-        "bytes": 342216
+        "sha256": "d392fea6cbc1d3dbbcb083a45e10f6d266a31e48d58ff7934716353ef3864494",
+        "count": 58,
+        "bytes": 405426
       },
       {
         "path": "search/bn/sahih-hadith-qudsi/islamhouse-adawi-1438-dbb1b453/part-0001.jsonl",
@@ -641477,26 +641539,26 @@
   "canonical_sources_unchanged": true,
   "snapshot_equivalence_note": "Provider ID overlap links source snapshots; snapshots and occurrences are not silently merged.",
   "counterparts": {
-    "total": 115927,
-    "arabic_available": 80524,
+    "total": 115942,
+    "arabic_available": 80531,
     "english_available": 9725,
     "arabic_external_links": 0,
     "english_external_links": 2677,
     "exact_links": 8905,
     "related_version_links": 329,
     "reviewed_parallel_links": 3174,
-    "unresolved": 103519,
+    "unresolved": 103534,
     "with_numbered_references": 7627,
     "by_language": {
       "ar": {
-        "total": 32267,
-        "arabic_available": 32267,
-        "unresolved": 32252,
+        "total": 32274,
+        "arabic_available": 32274,
+        "unresolved": 32259,
         "english_available": 15
       },
       "bn": {
-        "total": 456,
-        "unresolved": 456
+        "total": 464,
+        "unresolved": 464
       },
       "bs": {
         "total": 3,
@@ -641575,53 +641637,53 @@
     },
     "availability": {
       "totals": {
-        "total": 115927,
-        "arabic_text": 89293,
+        "total": 115942,
+        "arabic_text": 89300,
         "arabic_link": 9796,
-        "arabic_available": 99089,
+        "arabic_available": 99096,
         "english_text": 72424,
         "english_link": 4051,
         "english_available": 76475,
-        "missing_arabic": 16838,
-        "missing_english": 39452,
+        "missing_arabic": 16846,
+        "missing_english": 39467,
         "both_text": 63790,
         "both_available": 76453,
-        "arabic_only": 22636,
+        "arabic_only": 22643,
         "english_only": 22,
-        "neither_available": 16816
+        "neither_available": 16824
       },
       "by_language": {
         "ar": {
-          "total": 32267,
-          "arabic_text": 32267,
+          "total": 32274,
+          "arabic_text": 32274,
           "arabic_link": 0,
-          "arabic_available": 32267,
+          "arabic_available": 32274,
           "english_text": 32185,
           "english_link": 69,
           "english_available": 32254,
           "missing_arabic": 0,
-          "missing_english": 13,
+          "missing_english": 20,
           "both_text": 32185,
           "both_available": 32254,
-          "arabic_only": 13,
+          "arabic_only": 20,
           "english_only": 0,
           "neither_available": 0
         },
         "bn": {
-          "total": 456,
+          "total": 464,
           "arabic_text": 0,
           "arabic_link": 4,
           "arabic_available": 4,
           "english_text": 0,
           "english_link": 4,
           "english_available": 4,
-          "missing_arabic": 452,
-          "missing_english": 452,
+          "missing_arabic": 460,
+          "missing_english": 460,
           "both_text": 0,
           "both_available": 4,
           "arabic_only": 0,
           "english_only": 0,
-          "neither_available": 452
+          "neither_available": 460
         },
         "bs": {
           "total": 3,

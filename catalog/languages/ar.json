@@ -3,9 +3,65 @@
   "language": "ar",
   "name": "ar",
   "scope": "public_source_snapshots",
-  "record_count": 32267,
+  "record_count": 32274,
   "count_unit": "source narration/entry occurrences across editions; not unique canonical Hadith",
   "datasets": [
+    {
+      "dataset_id": "ar-hisn-binwahaf-source-references",
+      "language": "ar",
+      "book_key": "hisn-al-muslim",
+      "edition": "binwahaf-arabic-hisn-source-references",
+      "count": 7,
+      "release_status": "source_imported",
+      "source_file": "materials/ar-hisn-binwahaf-source-references/source.json",
+      "source_sha256": "96231ef284787b5b6c29ac71e13bb088b2b355bee8994a35dfd9030f050f4471",
+      "canonical_records_path": "materials/ar-hisn-binwahaf-source-references/records.json",
+      "canonical_records_sha256": "b0bca846fcefbda33cc216726f8aa753080cd9a076d25c46e01be624ba6972cd",
+      "source_descriptor": {
+        "path": "materials/ar-hisn-binwahaf-source-references/source.json",
+        "sha256": "96231ef284787b5b6c29ac71e13bb088b2b355bee8994a35dfd9030f050f4471",
+        "name": "حصن المسلم من أذكار الكتاب والسنة",
+        "format": "json",
+        "url": "https://binwahaf.com/ar/audio-book-series/897/"
+      },
+      "adapter": "records-v1",
+      "manifest_path": "materials/ar-hisn-binwahaf-source-references/manifest.json",
+      "publication": {
+        "visibility": "public",
+        "status": "published_source_import",
+        "authorized": true,
+        "decision": "owner_requested_public_source_import",
+        "decision_date_japan": "2026-12-16",
+        "manifest_path": "materials/ar-hisn-binwahaf-source-references/manifest.json",
+        "independent_qc_asserted": false,
+        "rights_clearance_asserted": false
+      },
+      "available_locally": true,
+      "public_text_published": true,
+      "source_name": "حصن المسلم من أذكار الكتاب والسنة",
+      "translation_provenance": {
+        "origin": "unknown",
+        "label": "Translation origin not established",
+        "basis": "No source-specific translation provenance supplied",
+        "human_involvement": "not_established",
+        "ai_translation": "unknown",
+        "evidence_ids": [],
+        "scope_note": "Original source metadata is preserved; current translation classification follows the recorded provenance evidence and owner policy.",
+        "policy_path": null,
+        "current_policy": {
+          "classification": "human",
+          "basis": "explicit_owner_default_for_new_books_unless_source_declares_otherwise",
+          "decision_date_japan": "2026-11-11",
+          "policy_path": "catalog/provenance-policy.json"
+        }
+      },
+      "current_translation_policy": {
+        "classification": "human",
+        "basis": "explicit_owner_default_for_new_books_unless_source_declares_otherwise",
+        "decision_date_japan": "2026-11-11",
+        "policy_path": "catalog/provenance-policy.json"
+      }
+    },
     {
       "dataset_id": "fawaz-abudawud-df57907be352-ar",
       "language": "ar",

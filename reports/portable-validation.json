@@ -4,15 +4,15 @@
   "scope": "public_source_snapshots",
   "current_translation_origins": {
     "ai": 2,
-    "human": 114760,
+    "human": 114775,
     "unknown": 1165
   },
-  "checked_at_utc": "2026-12-16T01:04:40.066761+00:00",
-  "record_count": 115927,
-  "source_dataset_count": 274,
+  "checked_at_utc": "2026-12-16T09:05:05.247974+00:00",
+  "record_count": 115942,
+  "source_dataset_count": 275,
   "by_language": {
-    "ar": 32267,
-    "bn": 456,
+    "ar": 32274,
+    "bn": 464,
     "bs": 3,
     "de": 3,
     "en": 3684,
@@ -28,7 +28,8 @@
     "zh-CN": 10835
   },
   "by_dataset": {
-    "bn-hisn-islamhouse-mobile-7a1b5a04": 250,
+    "ar-hisn-binwahaf-source-references": 7,
+    "bn-hisn-islamhouse-mobile-7a1b5a04": 258,
     "bn-islamhouse-qudsi-dbb1b453": 69,
     "bn-islamhouse-selected-v1-ef7cff1f": 38,
     "bn-islamhouse-selected-v2-5c737ef8": 34,
@@ -304,14 +305,14 @@
     "zh-muwatta-shaybani-yu-2000-docx": 1006
   },
   "coverage": {
-    "canonical_occurrences_compared": 115927,
-    "projection_objects_compared": 115927,
-    "exact_arabic_and_translation_codepoints_compared": 88852502,
-    "canonical_record_files_hashed": 274,
-    "source_and_legacy_files_hashed": 61373,
-    "ordered_search_shards_hashed": 1351,
-    "canonical_record_digest_checks": 115927,
-    "complete_public_projection_objects_reconstructed": 115927,
+    "canonical_occurrences_compared": 115942,
+    "projection_objects_compared": 115942,
+    "exact_arabic_and_translation_codepoints_compared": 88854601,
+    "canonical_record_files_hashed": 275,
+    "source_and_legacy_files_hashed": 61375,
+    "ordered_search_shards_hashed": 1352,
+    "canonical_record_digest_checks": 115942,
+    "complete_public_projection_objects_reconstructed": 115942,
     "pdf_page_images_reviewed": 0,
     "source_glyph_or_linguistic_reviews_performed": 0
   },
@@ -377,19 +378,29 @@
       "sha256": "28f86705f984c270f1e393c7e69d8ba158998b633772460fa7d2957bb98d29c9"
     },
     {
+      "path": "materials/ar-hisn-binwahaf-source-references/source.json",
+      "bytes": 4659,
+      "sha256": "96231ef284787b5b6c29ac71e13bb088b2b355bee8994a35dfd9030f050f4471"
+    },
+    {
+      "path": "materials/ar-hisn-binwahaf-source-references/records.json",
+      "bytes": 13633,
+      "sha256": "b0bca846fcefbda33cc216726f8aa753080cd9a076d25c46e01be624ba6972cd"
+    },
+    {
       "path": "materials/bn-hisn-islamhouse-mobile-7a1b5a04/source.json",
-      "bytes": 815127,
-      "sha256": "c60e1ec45970b1b17330c51c96348ae25087a45c5daa41fcaab573a1152eff6b"
+      "bytes": 847862,
+      "sha256": "0d4718feaa6ed74a356dd20addfdbc6c652a7a2cb50fd6bd31ab28ce23561b02"
     },
     {
       "path": "sources/reader-groups/bn-hisn-islamhouse-mobile-7a1b5a04.json",
-      "bytes": 586834,
-      "sha256": "daac8029551d240cd04a1dc0920588fde8ea2cc630bfc35411720a9b6b510868"
+      "bytes": 602037,
+      "sha256": "0233ad6ab1983a331b2ebc2500ead21d5809641ecf262e0aaaa71cb1e727a8b9"
     },
     {
       "path": "materials/bn-hisn-islamhouse-mobile-7a1b5a04/records.json",
-      "bytes": 1443976,
-      "sha256": "474a0082250a227bf2cd0c9671b6fe2d4f2a8a84dfa7c981027370c35613b32c"
+      "bytes": 1498419,
+      "sha256": "2f281e3899a90ba7e4192d6551d6a3225b230b0d25d332e0dcc557994405e867"
     },
     {
       "path": "materials/bn-islamhouse-qudsi-dbb1b453/source.json",
@@ -307182,43 +307193,43 @@
       "sha256": "6645891278ead10c167c5ad449e78c9c94f2818675dcb59cb4ff55689d9621ae"
     }
   ],
-  "search_stream_sha256": "b4b930fa58cf5363c0c09747106374cfb6c0c333f05e5b77f88d16321791996d",
+  "search_stream_sha256": "07ef9eacd15af09c60e0d39cc226d79f06154b1af96cc546368a5cdf5866dd16",
   "reader": {
     "path": "hadith-bank-reader.html",
-    "sha256": "5b1f210f4e89090b4babf7d93d170ff448a1200cfdc42da5e5f68e47c5ce01c0",
-    "bytes": 2931570,
-    "embedded_objects_compared": 115927,
+    "sha256": "adf4a1f981da1e00bbfbdc599b197c3ec86c780f32d70d4ed8bd582bc219e362",
+    "bytes": 2942035,
+    "embedded_objects_compared": 115942,
     "data_shards_verified": 1569,
-    "reviewed_reading_groups": 684,
-    "grouped_reading_count": 114966,
+    "reviewed_reading_groups": 691,
+    "grouped_reading_count": 114974,
     "external_script_or_stylesheet_dependencies": false,
     "reader_store_metrics": {
       "directory": {
-        "record_count": 115927,
+        "record_count": 115942,
         "shard_count": 20,
-        "compressed_bytes": 1625843,
-        "uncompressed_bytes": 39998296,
+        "compressed_bytes": 1626238,
+        "uncompressed_bytes": 40003768,
         "max_row_bytes": 467
       },
       "search": {
-        "record_count": 115927,
+        "record_count": 115942,
         "shard_count": 363,
-        "compressed_bytes": 81652938,
-        "uncompressed_bytes": 753231940,
+        "compressed_bytes": 81656472,
+        "uncompressed_bytes": 753249721,
         "max_row_bytes": 215760
       },
       "annotations": {
-        "record_count": 115927,
+        "record_count": 115942,
         "shard_count": 95,
-        "compressed_bytes": 26876463,
-        "uncompressed_bytes": 196295332,
+        "compressed_bytes": 26879004,
+        "uncompressed_bytes": 196314643,
         "max_row_bytes": 128046
       },
       "details": {
-        "record_count": 115927,
+        "record_count": 115942,
         "shard_count": 1091,
-        "compressed_bytes": 194804209,
-        "uncompressed_bytes": 2268671419,
+        "compressed_bytes": 194796381,
+        "uncompressed_bytes": 2268765971,
         "max_row_bytes": 257373
       }
     },
@@ -307228,21 +307239,21 @@
       "annotations": 128046
     },
     "max_detail_record_bytes": 257373,
-    "directory_bytes": 39998296,
-    "detail_stream_sha256": "b4b930fa58cf5363c0c09747106374cfb6c0c333f05e5b77f88d16321791996d",
+    "directory_bytes": 40003768,
+    "detail_stream_sha256": "07ef9eacd15af09c60e0d39cc226d79f06154b1af96cc546368a5cdf5866dd16",
     "discovery": {
-      "record_count": 115927,
-      "occurrence_ids_sha256": "ade5889031e69d8bb759f445bc7d3dd406ea443d326c3beadea4d2691d392584",
-      "indexed_quotation_fields_sha256": "92f86a51f7ba8fe6639e1c1a8c87608966186e523891bce52e47cfbe07877dc8",
-      "family_count": 108943,
+      "record_count": 115942,
+      "occurrence_ids_sha256": "2f7fea62f26b3215f249fefe4989b66637a94172a658db1e4e3df2f63544fe41",
+      "indexed_quotation_fields_sha256": "9eb587840d262265681649e44112765ecd5cede8a469a2ab4565029618e87153",
+      "family_count": 108951,
       "source_text_modified": false,
-      "source_bound_families_verified": 3102
+      "source_bound_families_verified": 3109
     }
   },
   "navigation": {
-    "markdown_files_checked": 5438,
-    "local_targets_checked": 277171,
-    "external_links_not_requested": 1315581,
+    "markdown_files_checked": 5442,
+    "local_targets_checked": 277220,
+    "external_links_not_requested": 1315646,
     "fragment_anchors_checked": false
   },
   "baseline_git": {
@@ -307251,10 +307262,10 @@
   },
   "public_scope": {
     "enforced": true,
-    "authorized_dataset_count": 274,
+    "authorized_dataset_count": 275,
     "public_snapshot_hashes_pinned": true,
     "unregistered_attachment_paths_and_extra_text_excluded": true,
-    "registered_material_manifests_verified": 224,
+    "registered_material_manifests_verified": 225,
     "unregistered_source_documents_absent": true,
     "source_review_and_rights_statuses_preserved": true
   },

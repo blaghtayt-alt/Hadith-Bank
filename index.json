@@ -187,7 +187,7 @@
       "name": "Bengali",
       "catalog": "catalog/languages/bn.json",
       "materials_catalog": "catalog/languages/bn.json",
-      "record_count": 456,
+      "record_count": 464,
       "source_dataset_count": 10,
       "books": [
         "bukhari",
@@ -239,11 +239,12 @@
       "name": "ar",
       "catalog": "catalog/languages/ar.json",
       "materials_catalog": "catalog/languages/ar.json",
-      "record_count": 32267,
-      "source_dataset_count": 24,
+      "record_count": 32274,
+      "source_dataset_count": 25,
       "books": [
         "abu-dawud",
         "bukhari",
+        "hisn-al-muslim",
         "ibn-majah",
         "malik",
         "muslim",
@@ -359,10 +360,30 @@
       "independentProQC": "pending"
     },
     {
+      "id": "ar-hisn-binwahaf-source-references",
+      "kind": "records-v1",
+      "materialManifest": "materials/ar-hisn-binwahaf-source-references/manifest.json",
+      "count": 7,
+      "status": "published_source_import",
+      "publicTextPublished": true,
+      "independentProQC": "not_asserted",
+      "sourceReviewHistoryPreserved": true,
+      "publication": {
+        "visibility": "public",
+        "status": "published_source_import",
+        "authorized": true,
+        "decision": "owner_requested_public_source_import",
+        "decision_date_japan": "2026-12-16",
+        "manifest_path": "materials/ar-hisn-binwahaf-source-references/manifest.json",
+        "independent_qc_asserted": false,
+        "rights_clearance_asserted": false
+      }
+    },
+    {
       "id": "bn-hisn-islamhouse-mobile-7a1b5a04",
       "kind": "records-v1",
       "materialManifest": "materials/bn-hisn-islamhouse-mobile-7a1b5a04/manifest.json",
-      "count": 250,
+      "count": 258,
       "status": "published_pending_review",
       "publicTextPublished": true,
       "independentProQC": "pending",
@@ -4840,10 +4861,10 @@
     }
   ],
   "scope": "public_source_snapshots",
-  "recordCount": 115927,
+  "recordCount": 115942,
   "languageCount": 15,
   "countUnit": "source narration/entry occurrences across editions; not unique canonical Hadith",
-  "sourceDatasetCount": 274,
+  "sourceDatasetCount": 275,
   "sourceDatasets": [
     {
       "dataset_id": "hadeethenc-ja-sqlite-a81da9af28f854f6",
@@ -5116,19 +5137,75 @@
       }
     },
     {
+      "dataset_id": "ar-hisn-binwahaf-source-references",
+      "language": "ar",
+      "book_key": "hisn-al-muslim",
+      "edition": "binwahaf-arabic-hisn-source-references",
+      "count": 7,
+      "release_status": "source_imported",
+      "source_file": "materials/ar-hisn-binwahaf-source-references/source.json",
+      "source_sha256": "96231ef284787b5b6c29ac71e13bb088b2b355bee8994a35dfd9030f050f4471",
+      "canonical_records_path": "materials/ar-hisn-binwahaf-source-references/records.json",
+      "canonical_records_sha256": "b0bca846fcefbda33cc216726f8aa753080cd9a076d25c46e01be624ba6972cd",
+      "source_descriptor": {
+        "path": "materials/ar-hisn-binwahaf-source-references/source.json",
+        "sha256": "96231ef284787b5b6c29ac71e13bb088b2b355bee8994a35dfd9030f050f4471",
+        "name": "حصن المسلم من أذكار الكتاب والسنة",
+        "format": "json",
+        "url": "https://binwahaf.com/ar/audio-book-series/897/"
+      },
+      "adapter": "records-v1",
+      "manifest_path": "materials/ar-hisn-binwahaf-source-references/manifest.json",
+      "publication": {
+        "visibility": "public",
+        "status": "published_source_import",
+        "authorized": true,
+        "decision": "owner_requested_public_source_import",
+        "decision_date_japan": "2026-12-16",
+        "manifest_path": "materials/ar-hisn-binwahaf-source-references/manifest.json",
+        "independent_qc_asserted": false,
+        "rights_clearance_asserted": false
+      },
+      "available_locally": true,
+      "public_text_published": true,
+      "source_name": "حصن المسلم من أذكار الكتاب والسنة",
+      "translation_provenance": {
+        "origin": "unknown",
+        "label": "Translation origin not established",
+        "basis": "No source-specific translation provenance supplied",
+        "human_involvement": "not_established",
+        "ai_translation": "unknown",
+        "evidence_ids": [],
+        "scope_note": "Original source metadata is preserved; current translation classification follows the recorded provenance evidence and owner policy.",
+        "policy_path": null,
+        "current_policy": {
+          "classification": "human",
+          "basis": "explicit_owner_default_for_new_books_unless_source_declares_otherwise",
+          "decision_date_japan": "2026-11-11",
+          "policy_path": "catalog/provenance-policy.json"
+        }
+      },
+      "current_translation_policy": {
+        "classification": "human",
+        "basis": "explicit_owner_default_for_new_books_unless_source_declares_otherwise",
+        "decision_date_japan": "2026-11-11",
+        "policy_path": "catalog/provenance-policy.json"
+      }
+    },
+    {
       "dataset_id": "bn-hisn-islamhouse-mobile-7a1b5a04",
       "language": "bn",
       "book_key": "hisn-al-muslim",
       "edition": "islamhouse-mobile-7a1b5a04",
-      "count": 250,
+      "count": 258,
       "release_status": "source_review_pending",
       "source_file": "materials/bn-hisn-islamhouse-mobile-7a1b5a04/source.json",
-      "source_sha256": "c60e1ec45970b1b17330c51c96348ae25087a45c5daa41fcaab573a1152eff6b",
+      "source_sha256": "0d4718feaa6ed74a356dd20addfdbc6c652a7a2cb50fd6bd31ab28ce23561b02",
       "canonical_records_path": "materials/bn-hisn-islamhouse-mobile-7a1b5a04/records.json",
-      "canonical_records_sha256": "474a0082250a227bf2cd0c9671b6fe2d4f2a8a84dfa7c981027370c35613b32c",
+      "canonical_records_sha256": "2f281e3899a90ba7e4192d6551d6a3225b230b0d25d332e0dcc557994405e867",
       "source_descriptor": {
         "path": "materials/bn-hisn-islamhouse-mobile-7a1b5a04/source.json",
-        "sha256": "c60e1ec45970b1b17330c51c96348ae25087a45c5daa41fcaab573a1152eff6b",
+        "sha256": "0d4718feaa6ed74a356dd20addfdbc6c652a7a2cb50fd6bd31ab28ce23561b02",
         "name": "হিসনুল মুসলিম [মুসলিমের দুর্গ]",
         "format": "json",
         "url": "https://islamhouse.com/1588"
@@ -5150,8 +5227,8 @@
       "supporting_files": [
         {
           "path": "sources/reader-groups/bn-hisn-islamhouse-mobile-7a1b5a04.json",
-          "sha256": "daac8029551d240cd04a1dc0920588fde8ea2cc630bfc35411720a9b6b510868",
-          "size_bytes": 586834
+          "sha256": "0233ad6ab1983a331b2ebc2500ead21d5809641ecf262e0aaaa71cb1e727a8b9",
+          "size_bytes": 602037
         }
       ],
       "source_name": "হিসনুল মুসলিম [মুসলিমের দুর্গ]",
