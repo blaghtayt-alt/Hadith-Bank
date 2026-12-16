@@ -25707,14 +25707,25 @@
         }
       ],
       "expectedAddedCount": 1,
-      "actualAddedCount": 0,
-      "publicationStatus": "staged_pending_hosted_validation",
+      "actualAddedCount": 1,
+      "publicationStatus": "verified_live",
       "branch": "books/bn-mobile-hisn-h135",
-      "pullRequest": null,
-      "commit": null,
+      "pullRequest": "https://github.com/blaghtayt-alt/Hadith-Bank/pull/119",
+      "commit": "8e74ced79f282e01ac1b4f3a0a19e8f556936533",
       "buildReceipt": null,
-      "deploymentReceipt": null,
-      "liveRecordsChecked": [],
+      "deploymentReceipt": {
+        "verifiedBothReaders": true,
+        "dualLiveSHA256": "4044a25d5141ff1473f36150ac5aca4894fe962ab29a3641843cbe171f095b6b",
+        "oldBookmarksAndOpenTabsVerified": true
+      },
+      "liveRecordsChecked": [
+        {
+          "id": "bn:hisn-islamhouse-mobile-7a1b5a04:h135",
+          "url": "https://blaghtayt-alt.github.io/Hadith-Bank/hadith/bn/hisn-al-muslim/islamhouse-mobile-7a1b5a04/fdf36cfe4c547ad615ead1eb.html",
+          "original": "https://blaghtayt-alt.github.io/Hadith-Bank/hadith/bn/hisn-al-muslim/islamhouse-mobile-7a1b5a04/fdf36cfe4c547ad615ead1eb.html",
+          "next": "https://blaghtayt-alt.github.io/Hadith-Bank-Next/hadith/bn/hisn-al-muslim/islamhouse-mobile-7a1b5a04/fdf36cfe4c547ad615ead1eb.html"
+        }
+      ],
       "readerScreenshotCount": 0,
       "newArabicCount": 0,
       "alreadyIntegrated": [],
@@ -25755,6 +25766,139 @@
       "earliestPendingGap": "bn:hisn-islamhouse-mobile-7a1b5a04:h021",
       "nextSourceItemToReview": "bn:hisn-islamhouse-mobile-7a1b5a04:h021",
       "nextReviewedItemWaitingIntegration": "bn:hisn-islamhouse-mobile-7a1b5a04:h135"
+    },
+    {
+      "batchId": "bn-mobile-hisn-final-eight-20261216",
+      "book": "হিসনুল মুসলিম [মুসলিমের দুর্গ]",
+      "sourceEdition": "islamhouse-mobile-7a1b5a04",
+      "sourceLanguage": "bn",
+      "sourceManifest": {
+        "path": "materials/bn-hisn-islamhouse-mobile-7a1b5a04/manifest.json",
+        "sha256": "ae5c2c5f407de8281aa85e4e9b7ccb08b31df516348919aa0cf4e7f83fe3798e"
+      },
+      "sourceCheckpoint": {
+        "version": "v729",
+        "manifest_sha256": "3cf60aedda076dac399cac60e60b283b5fd9f48e17a6e099b6ab1bb04dac9779"
+      },
+      "includedOccurrenceIds": [
+        "bn:hisn-islamhouse-mobile-7a1b5a04:h021",
+        "bn:hisn-islamhouse-mobile-7a1b5a04:h118",
+        "bn:hisn-islamhouse-mobile-7a1b5a04:h145",
+        "bn:hisn-islamhouse-mobile-7a1b5a04:h160",
+        "bn:hisn-islamhouse-mobile-7a1b5a04:h161",
+        "bn:hisn-islamhouse-mobile-7a1b5a04:h168",
+        "bn:hisn-islamhouse-mobile-7a1b5a04:h225",
+        "bn:hisn-islamhouse-mobile-7a1b5a04:h232"
+      ],
+      "newArabicReferenceOccurrenceIds": [
+        "ar-hisn-binwahaf-source-references:n118",
+        "ar-hisn-binwahaf-source-references:n145",
+        "ar-hisn-binwahaf-source-references:n160",
+        "ar-hisn-binwahaf-source-references:n161",
+        "ar-hisn-binwahaf-source-references:n168",
+        "ar-hisn-binwahaf-source-references:n225",
+        "ar-hisn-binwahaf-source-references:n232"
+      ],
+      "existingArabicOccurrenceIds": [
+        "fil-hisn-muslim-3e409dd7:N021"
+      ],
+      "occurrenceEvidence": [
+        {
+          "id": "bn:hisn-islamhouse-mobile-7a1b5a04:h021",
+          "translationSHA256": "5477a19b592ac44b569801ae094d9c59f1a9d9577083859ef0d3095729caebf7",
+          "source": [
+            62,
+            63
+          ],
+          "arabicWitness": "https://binwahaf.com/ar/audio-book-lesson/1055/",
+          "association": "different_printed_wording"
+        },
+        {
+          "id": "bn:hisn-islamhouse-mobile-7a1b5a04:h118",
+          "translationSHA256": "db62cb3b215c444ef2f4a5ac7f82cf5380a31e2e97df6875be5f4238dd90e171",
+          "source": [
+            202,
+            203,
+            204
+          ],
+          "arabicWitness": "https://binwahaf.com/ar/audio-book-lesson/1162/",
+          "association": "source_excerpt"
+        },
+        {
+          "id": "bn:hisn-islamhouse-mobile-7a1b5a04:h145",
+          "translationSHA256": "8bac24f12aef1e14f996873822dc7ab429e93e71f9fcd69d7ce3914ae903e858",
+          "source": [
+            227,
+            228
+          ],
+          "arabicWitness": "https://binwahaf.com/ar/audio-book-lesson/1193/",
+          "association": "source_excerpt"
+        },
+        {
+          "id": "bn:hisn-islamhouse-mobile-7a1b5a04:h160",
+          "translationSHA256": "f9a2dacf68a581ae9d7e4aab293fe568ea8142347b7c7336fd7b2dfd6ad070c3",
+          "source": [
+            247
+          ],
+          "arabicWitness": "https://binwahaf.com/ar/audio-book-lesson/1206/",
+          "association": "source_excerpt"
+        },
+        {
+          "id": "bn:hisn-islamhouse-mobile-7a1b5a04:h161",
+          "translationSHA256": "3954eefdb5c2beb4d38c661caba53cf10604ced7959f4be78a81cd96e522c164",
+          "source": [
+            250
+          ],
+          "arabicWitness": "https://binwahaf.com/ar/audio-book-lesson/1208/",
+          "association": "source_excerpt"
+        },
+        {
+          "id": "bn:hisn-islamhouse-mobile-7a1b5a04:h168",
+          "translationSHA256": "89a9f8a9fe1218958bdbd57701980ebc50663f82de50dbe1e920cb01880d72a9",
+          "source": [
+            257,
+            258
+          ],
+          "arabicWitness": "https://binwahaf.com/ar/audio-book-lesson/1216/",
+          "association": "source_excerpt"
+        },
+        {
+          "id": "bn:hisn-islamhouse-mobile-7a1b5a04:h225",
+          "translationSHA256": "dd35cb42a82fe5670907b5ee9efbcdaea1a7407dbe958c3a69fa15ce881ed3df",
+          "source": [
+            310
+          ],
+          "arabicWitness": "https://binwahaf.com/ar/audio-book-lesson/1275/",
+          "association": "source_excerpt"
+        },
+        {
+          "id": "bn:hisn-islamhouse-mobile-7a1b5a04:h232",
+          "translationSHA256": "773165e504802dfd003fb6af721f3174f1179f7bd769f9914856dcacab161b98",
+          "source": [
+            315,
+            316
+          ],
+          "arabicWitness": "https://binwahaf.com/ar/audio-book-lesson/1283/",
+          "association": "source_excerpt"
+        }
+      ],
+      "expectedAddedCount": 8,
+      "actualAddedCount": 0,
+      "expectedArabicReferenceCount": 7,
+      "publicationStatus": "staged_pending_hosted_validation",
+      "branch": "books/bn-mobile-hisn-final-eight",
+      "pullRequest": null,
+      "commit": null,
+      "buildReceipt": null,
+      "deploymentReceipt": null,
+      "liveRecordsChecked": [],
+      "readerScreenshotCount": 0,
+      "newArabicCount": 7,
+      "alreadyIntegrated": [],
+      "held": [],
+      "earliestPendingGap": null,
+      "nextSourceItemToReview": null,
+      "nextReviewedItemWaitingIntegration": "bn:hisn-islamhouse-mobile-7a1b5a04:h021"
     }
   ],
   "integrationResume": {
