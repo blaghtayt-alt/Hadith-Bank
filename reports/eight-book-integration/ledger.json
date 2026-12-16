@@ -25606,14 +25606,31 @@
         }
       ],
       "expectedAddedCount": 2,
-      "actualAddedCount": 0,
-      "publicationStatus": "staged_pending_hosted_validation",
+      "actualAddedCount": 2,
+      "publicationStatus": "verified_live",
       "branch": "books/bn-mobile-hisn-followon-18",
-      "pullRequest": null,
-      "commit": null,
+      "pullRequest": "https://github.com/blaghtayt-alt/Hadith-Bank/pull/118",
+      "commit": "29ce2055922648fb86e4cb1ab050aec78902b702",
       "buildReceipt": null,
-      "deploymentReceipt": null,
-      "liveRecordsChecked": [],
+      "deploymentReceipt": {
+        "verifiedBothReaders": true,
+        "dualLiveSHA256": "50ca4bbb3e07c0bdab701b65803121c3d9d5035b165128f975883646ea13ad7f",
+        "oldBookmarksAndOpenTabsVerified": true
+      },
+      "liveRecordsChecked": [
+        {
+          "id": "bn:hisn-islamhouse-mobile-7a1b5a04:h264",
+          "url": "https://blaghtayt-alt.github.io/Hadith-Bank/hadith/bn/hisn-al-muslim/islamhouse-mobile-7a1b5a04/f8225cb358336440d4f21165.html",
+          "original": "https://blaghtayt-alt.github.io/Hadith-Bank/hadith/bn/hisn-al-muslim/islamhouse-mobile-7a1b5a04/f8225cb358336440d4f21165.html",
+          "next": "https://blaghtayt-alt.github.io/Hadith-Bank-Next/hadith/bn/hisn-al-muslim/islamhouse-mobile-7a1b5a04/f8225cb358336440d4f21165.html"
+        },
+        {
+          "id": "bn:hisn-islamhouse-mobile-7a1b5a04:h265",
+          "url": "https://blaghtayt-alt.github.io/Hadith-Bank/hadith/bn/hisn-al-muslim/islamhouse-mobile-7a1b5a04/2a1f804c04402e0b7b5b5d73.html",
+          "original": "https://blaghtayt-alt.github.io/Hadith-Bank/hadith/bn/hisn-al-muslim/islamhouse-mobile-7a1b5a04/2a1f804c04402e0b7b5b5d73.html",
+          "next": "https://blaghtayt-alt.github.io/Hadith-Bank-Next/hadith/bn/hisn-al-muslim/islamhouse-mobile-7a1b5a04/2a1f804c04402e0b7b5b5d73.html"
+        }
+      ],
       "readerScreenshotCount": 0,
       "newArabicCount": 0,
       "alreadyIntegrated": [],
@@ -25658,6 +25675,86 @@
       "earliestPendingGap": "bn:hisn-islamhouse-mobile-7a1b5a04:h021",
       "nextSourceItemToReview": "bn:hisn-islamhouse-mobile-7a1b5a04:h021",
       "nextReviewedItemWaitingIntegration": null
+    },
+    {
+      "batchId": "bn-mobile-hisn-h135-20261216",
+      "book": "হিসনুল মুসলিম [মুসলিমের দুর্গ]",
+      "sourceEdition": "islamhouse-mobile-7a1b5a04",
+      "sourceLanguage": "bn",
+      "sourceManifest": {
+        "path": "materials/bn-hisn-islamhouse-mobile-7a1b5a04/manifest.json",
+        "sha256": "88cea45375ccea40c1909fcaf8e5ba428b0bbe17271db684e43d309cd0f56309"
+      },
+      "sourceCheckpoint": {
+        "version": "v729",
+        "manifest_sha256": "3cf60aedda076dac399cac60e60b283b5fd9f48e17a6e099b6ab1bb04dac9779"
+      },
+      "includedOccurrenceIds": [
+        "bn:hisn-islamhouse-mobile-7a1b5a04:h135"
+      ],
+      "existingArabicOccurrenceIds": [
+        "fa-targhib-v2-p02837-u01"
+      ],
+      "occurrenceEvidence": [
+        {
+          "id": "bn:hisn-islamhouse-mobile-7a1b5a04:h135",
+          "translationSHA256": "fa1b155ceb9a1b1f9885dfe82d4eebe212db457429f95d4809a6d75f5f9ba7ff",
+          "source": {
+            "reportPhysicalPage": 221,
+            "referencePhysicalPage": 412,
+            "printedSourceEntry": 135
+          }
+        }
+      ],
+      "expectedAddedCount": 1,
+      "actualAddedCount": 0,
+      "publicationStatus": "staged_pending_hosted_validation",
+      "branch": "books/bn-mobile-hisn-h135",
+      "pullRequest": null,
+      "commit": null,
+      "buildReceipt": null,
+      "deploymentReceipt": null,
+      "liveRecordsChecked": [],
+      "readerScreenshotCount": 0,
+      "newArabicCount": 0,
+      "alreadyIntegrated": [],
+      "held": [
+        {
+          "id": "bn:hisn-islamhouse-mobile-7a1b5a04:h021",
+          "reason": "Material difference in source print remains unresolved."
+        },
+        {
+          "id": "bn:hisn-islamhouse-mobile-7a1b5a04:h118",
+          "reason": "The printed Umar attribution and prayer scope lack an exact active Arabic witness."
+        },
+        {
+          "id": "bn:hisn-islamhouse-mobile-7a1b5a04:h145",
+          "reason": "A matching active Arabic witness for the printed source attribution has not been established."
+        },
+        {
+          "id": "bn:hisn-islamhouse-mobile-7a1b5a04:h160",
+          "reason": "The distinct source formula and attribution still require exact Arabic linkage."
+        },
+        {
+          "id": "bn:hisn-islamhouse-mobile-7a1b5a04:h161",
+          "reason": "A matching active Arabic witness for the printed source attribution has not been established."
+        },
+        {
+          "id": "bn:hisn-islamhouse-mobile-7a1b5a04:h168",
+          "reason": "The available Arabic witness names a different speaker."
+        },
+        {
+          "id": "bn:hisn-islamhouse-mobile-7a1b5a04:h225",
+          "reason": "The source matches the chapter-preface statement rather than the registered numbered report; an exact active Arabic witness is pending."
+        },
+        {
+          "id": "bn:hisn-islamhouse-mobile-7a1b5a04:h232",
+          "reason": "The base report and bracketed clause use different source witnesses; exact active Arabic linkage is pending."
+        }
+      ],
+      "earliestPendingGap": "bn:hisn-islamhouse-mobile-7a1b5a04:h021",
+      "nextSourceItemToReview": "bn:hisn-islamhouse-mobile-7a1b5a04:h021",
+      "nextReviewedItemWaitingIntegration": "bn:hisn-islamhouse-mobile-7a1b5a04:h135"
     }
   ],
   "integrationResume": {
