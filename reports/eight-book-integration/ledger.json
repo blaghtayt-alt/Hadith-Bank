@@ -27515,15 +27515,23 @@
         }
       ],
       "expectedAddedCount": 1,
-      "actualAddedCount": 0,
+      "actualAddedCount": 1,
       "newArabicCount": 0,
-      "publicationStatus": "staged_pending_hosted_validation",
+      "publicationStatus": "verified_live_both_readers",
       "branch": "books/hi-hisn-short80-s018-f02-reviewed",
-      "pullRequest": null,
-      "commit": null,
+      "pullRequest": "https://github.com/blaghtayt-alt/Hadith-Bank/pull/138",
+      "commit": "16e21fde5eee762ec2e21dc57c3f7ae52494aa43",
       "buildReceipt": null,
-      "deploymentReceipt": null,
-      "liveRecordsChecked": [],
+      "deploymentReceipt": {
+        "dualLiveSHA256": "041e9aed5d05b7f8f475e804464ac03ad621567420f045f864c3f195267edd64"
+      },
+      "liveRecordsChecked": [
+        {
+          "id": "hi:hisn-risala-short80-55649737:s018-f02",
+          "original": "https://blaghtayt-alt.github.io/Hadith-Bank/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/611f3cadc82eec41f4dab1e1.html",
+          "next": "https://blaghtayt-alt.github.io/Hadith-Bank-Next/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/611f3cadc82eec41f4dab1e1.html"
+        }
+      ],
       "readerScreenshotCount": 0,
       "alreadyIntegrated": [],
       "held": [
@@ -27535,6 +27543,48 @@
       "earliestPendingGap": "s001-quran-opening-p008",
       "nextSourceItemToReview": "s001-quran-opening-p008",
       "nextReviewedItemWaitingIntegration": "hi:hisn-risala-short80-55649737:s018-f02"
+    },
+    {
+      "batchId": "bn-qudsi-h087-reviewed-20261229",
+      "book": "Bengali Sahih Hadith Qudsi",
+      "sourceLanguage": "bn",
+      "sourceEdition": "bn-islamhouse-qudsi-dbb1b453",
+      "sourceCheckpoint": {
+        "version": "H087 complete source and private reader review",
+        "manifest_sha256": "acafd3bc8ae60c5d8297372dae43fca318cbfc19008b429f67a0f15efc6559cc"
+      },
+      "sourceManifest": {
+        "path": "materials/bn-islamhouse-qudsi-dbb1b453/manifest.json",
+        "sha256": "d533e91b44137cd51e5ce369fdb173b1a74da5f3db1b2d00746b3267e2e61017"
+      },
+      "includedOccurrenceIds": [
+        "bn:islamhouse-qudsi-dbb1b453:h087"
+      ],
+      "occurrenceEvidence": [
+        {
+          "id": "bn:islamhouse-qudsi-dbb1b453:h087",
+          "pdfPage": 116,
+          "printedPage": 114,
+          "translationSHA256": "1087b7b97e38f9d94bb5b5a33a4e597263a73d5cdef664278d7802e5089c732f",
+          "existingArabicOccurrenceId": "fawaz:df57907be352:muslim:7011"
+        }
+      ],
+      "expectedAddedCount": 1,
+      "actualAddedCount": 0,
+      "newArabicCount": 0,
+      "publicationStatus": "staged_pending_hosted_validation",
+      "branch": "books/bn-qudsi-h087-reviewed",
+      "pullRequest": null,
+      "commit": null,
+      "buildReceipt": null,
+      "deploymentReceipt": null,
+      "liveRecordsChecked": [],
+      "readerScreenshotCount": 0,
+      "alreadyIntegrated": [],
+      "held": [],
+      "earliestPendingGap": "H015 earliest numbered occurrence absent on main. Disposition requires separate reconciliation.",
+      "nextSourceItemToReview": "H015",
+      "nextReviewedItemWaitingIntegration": "bn:islamhouse-qudsi-dbb1b453:h087"
     }
   ],
   "integrationResume": {
