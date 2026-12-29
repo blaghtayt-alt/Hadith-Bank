@@ -27300,15 +27300,33 @@
         }
       ],
       "expectedAddedCount": 3,
-      "actualAddedCount": 0,
+      "actualAddedCount": 3,
       "newArabicCount": 0,
-      "publicationStatus": "staged_pending_hosted_validation",
+      "publicationStatus": "verified_live_both_readers",
       "branch": "books/hi-hisn-short80-p47-p69-three-reviewed",
-      "pullRequest": null,
-      "commit": null,
+      "pullRequest": "https://github.com/blaghtayt-alt/Hadith-Bank/pull/135",
+      "commit": "aeb85f700bf3c6964115b3955f30e1aefd670be2",
       "buildReceipt": null,
-      "deploymentReceipt": null,
-      "liveRecordsChecked": [],
+      "deploymentReceipt": {
+        "dualLiveSHA256": "afd61fbe13c5e906ef10609ea137d52b4ee4be6a9e00bd308b70d91b41683e9f"
+      },
+      "liveRecordsChecked": [
+        {
+          "id": "hi:hisn-risala-short80-55649737:s051-f01",
+          "original": "https://blaghtayt-alt.github.io/Hadith-Bank/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/2be8bb56908e8cc04a30b840.html",
+          "next": "https://blaghtayt-alt.github.io/Hadith-Bank-Next/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/2be8bb56908e8cc04a30b840.html"
+        },
+        {
+          "id": "hi:hisn-risala-short80-55649737:s054-f01",
+          "original": "https://blaghtayt-alt.github.io/Hadith-Bank/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/62ef6289896f4d8bef58357b.html",
+          "next": "https://blaghtayt-alt.github.io/Hadith-Bank-Next/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/62ef6289896f4d8bef58357b.html"
+        },
+        {
+          "id": "hi:hisn-risala-short80-55649737:s129-f01",
+          "original": "https://blaghtayt-alt.github.io/Hadith-Bank/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/9dfd176b6cf56b77074f0b74.html",
+          "next": "https://blaghtayt-alt.github.io/Hadith-Bank-Next/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/9dfd176b6cf56b77074f0b74.html"
+        }
+      ],
       "readerScreenshotCount": 0,
       "alreadyIntegrated": [
         "hi:hisn-risala-short80-55649737:s017-f01",
@@ -27328,6 +27346,54 @@
       "earliestPendingGap": "s005-f01",
       "nextSourceItemToReview": "s005-f01",
       "nextReviewedItemWaitingIntegration": "hi:hisn-risala-short80-55649737:s051-f01"
+    },
+    {
+      "batchId": "hi-hisn-short80-s047-f01-reviewed-20261229",
+      "book": "Hindi Hisn al-Muslim short edition",
+      "sourceLanguage": "hi",
+      "sourceEdition": "hi-hisn-risala-short80-55649737",
+      "sourceManifest": {
+        "path": "materials/hi-hisn-risala-short80-55649737/manifest.json",
+        "sha256": "fd6a0f159eddccdd33c4c3416613d68f6a3bb1f923ab3bbd1dffaefea21381cd"
+      },
+      "sourceCheckpoint": {
+        "version": "s047-f01-bounded-admission",
+        "manifest_sha256": "2ce07fefea5e4a9bf6cde3d98fb1c6ecb4ed2aae08409a7ba8260166a47a9bad"
+      },
+      "includedOccurrenceIds": [
+        "hi:hisn-risala-short80-55649737:s047-f01"
+      ],
+      "occurrenceEvidence": [
+        {
+          "id": "hi:hisn-risala-short80-55649737:s047-f01",
+          "source": [
+            46
+          ],
+          "translationSHA256": "5770ece1e1401d72d481126c06a76fce40b0bf592a6d4d3640c47c40c535ed97",
+          "existingArabicOccurrenceId": "ar-hisn-binwahaf-source-references:n145"
+        }
+      ],
+      "expectedAddedCount": 1,
+      "actualAddedCount": 0,
+      "newArabicCount": 0,
+      "publicationStatus": "staged_pending_hosted_validation",
+      "branch": "books/hi-hisn-short80-s047-f01-reviewed",
+      "pullRequest": null,
+      "commit": null,
+      "buildReceipt": null,
+      "deploymentReceipt": null,
+      "liveRecordsChecked": [],
+      "readerScreenshotCount": 0,
+      "alreadyIntegrated": [],
+      "held": [
+        {
+          "id": "hi:hisn-risala-short80-55649737:s056-f03",
+          "reason": "Hindi expansion and separate source admission remain pending."
+        }
+      ],
+      "earliestPendingGap": "s001-quran-opening-p008",
+      "nextSourceItemToReview": "s001-quran-opening-p008",
+      "nextReviewedItemWaitingIntegration": "hi:hisn-risala-short80-55649737:s047-f01"
     }
   ],
   "integrationResume": {
