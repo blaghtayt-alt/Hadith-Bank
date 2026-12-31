@@ -27613,18 +27613,26 @@
         }
       ],
       "expectedAddedCount": 1,
-      "actualAddedCount": 0,
+      "actualAddedCount": 1,
       "newArabicCount": 0,
-      "publicationStatus": "staged_pending_hosted_validation",
+      "publicationStatus": "verified_live_both_readers",
       "branch": "books/hi-hisn-short80-s008-f01-reviewed",
-      "pullRequest": null,
-      "commit": null,
+      "pullRequest": "https://github.com/blaghtayt-alt/Hadith-Bank/pull/140",
+      "commit": "b1f1af117115717f99157ffc543c5cff4cbecc26",
       "buildReceipt": {
         "privateCanonicalSHA256": "b359cfae4f5347aa70eca9afe7e464b2cc220ffa70daa90255adb70b0533e346",
         "privateReaderSHA256": "5de041488d76690c21492280b8cf372d39151e9909a522e67585c201b3792502"
       },
-      "deploymentReceipt": null,
-      "liveRecordsChecked": [],
+      "deploymentReceipt": {
+        "dualLiveSHA256": "3ce5655f5fd39251ab5bc6b46f35020bf2fd6b21fc005cbb640204c2d1e8979b"
+      },
+      "liveRecordsChecked": [
+        {
+          "id": "hi:hisn-risala-short80-55649737:s008-f01",
+          "original": "https://blaghtayt-alt.github.io/Hadith-Bank/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/4561c355f4d5521d05179eb5.html",
+          "next": "https://blaghtayt-alt.github.io/Hadith-Bank-Next/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/4561c355f4d5521d05179eb5.html"
+        }
+      ],
       "readerScreenshotCount": 0,
       "alreadyIntegrated": [],
       "held": [
@@ -27636,6 +27644,57 @@
       "earliestPendingGap": "s001-quran-opening-p008",
       "nextSourceItemToReview": "s001-quran-opening-p008",
       "nextReviewedItemWaitingIntegration": "hi:hisn-risala-short80-55649737:s008-f01"
+    },
+    {
+      "batchId": "hi-hisn-short80-s034-f02-reviewed",
+      "book": "Hindi Hisn al-Muslim short edition",
+      "sourceLanguage": "hi",
+      "sourceEdition": "hi-hisn-risala-short80-55649737",
+      "sourceManifest": {
+        "path": "materials/hi-hisn-risala-short80-55649737/manifest.json",
+        "sha256": "6dffac7c155cde9371f7b600a640d4630a9015af15aacb8738d26a33432f1669"
+      },
+      "sourceCheckpoint": {
+        "version": "s034-f02-publisher-note-and-reuse-preflight",
+        "manifest_sha256": "5c8eac9970dc0d882d91ce34eee3f1ddbd62b767c6038ad6879d3260e894bad9"
+      },
+      "includedOccurrenceIds": [
+        "hi:hisn-risala-short80-55649737:s034-f02"
+      ],
+      "occurrenceEvidence": [
+        {
+          "id": "hi:hisn-risala-short80-55649737:s034-f02",
+          "source": [
+            42
+          ],
+          "translationSHA256": "e1186c24700f8644d7425929a7719bb12829c9d64960c516e145b7552e064f08",
+          "existingArabicOccurrenceId": "fawaz:df57907be352:bukhari:2893"
+        }
+      ],
+      "expectedAddedCount": 1,
+      "actualAddedCount": 0,
+      "newArabicCount": 0,
+      "publicationStatus": "staged_pending_hosted_validation",
+      "branch": "books/hi-hisn-short80-s034-f02-reviewed",
+      "pullRequest": null,
+      "commit": null,
+      "buildReceipt": {
+        "privateCanonicalSHA256": "0de441261c7c3608561e5f0bdf25b91ab0af50b42d077be371bd35122976b20b",
+        "privateReaderSHA256": "15b601bda5a0cc57f15681c01fc91bf223e9a55e2bb5bb20b1a26469b8288031"
+      },
+      "deploymentReceipt": null,
+      "liveRecordsChecked": [],
+      "readerScreenshotCount": 0,
+      "alreadyIntegrated": [],
+      "held": [
+        {
+          "id": "hi:hisn-risala-short80-55649737:s005-f01",
+          "reason": "Separate Arabic source reference remains on admission and reuse hold."
+        }
+      ],
+      "earliestPendingGap": "s005-f01",
+      "nextSourceItemToReview": "s005-f01",
+      "nextReviewedItemWaitingIntegration": "hi:hisn-risala-short80-55649737:s034-f02"
     }
   ],
   "integrationResume": {
