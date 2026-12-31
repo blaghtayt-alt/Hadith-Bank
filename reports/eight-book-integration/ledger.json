@@ -27585,6 +27585,57 @@
       "earliestPendingGap": "H015 earliest numbered occurrence absent on main. Disposition requires separate reconciliation.",
       "nextSourceItemToReview": "H015",
       "nextReviewedItemWaitingIntegration": "bn:islamhouse-qudsi-dbb1b453:h087"
+    },
+    {
+      "batchId": "hi-hisn-short80-s008-f01-reviewed-20261231",
+      "book": "Hindi Hisn al-Muslim short edition",
+      "sourceLanguage": "hi",
+      "sourceEdition": "hi-hisn-risala-short80-55649737",
+      "sourceManifest": {
+        "path": "materials/hi-hisn-risala-short80-55649737/manifest.json",
+        "sha256": "d6190b8c058972b97ad75985815e023490abddeaf241bc726d7c0401d7118d5d"
+      },
+      "sourceCheckpoint": {
+        "version": "s008-f01-exact-admission-preflight",
+        "manifest_sha256": "5fe89934a9c4f0e45d572bd5f19f899eb347b835c25a121f5b8ab7160a438ef6"
+      },
+      "includedOccurrenceIds": [
+        "hi:hisn-risala-short80-55649737:s008-f01"
+      ],
+      "occurrenceEvidence": [
+        {
+          "id": "hi:hisn-risala-short80-55649737:s008-f01",
+          "source": [
+            11
+          ],
+          "translationSHA256": "355e349bba56e738bc4a2795fe4bdf15a50331335806ed06354e6f332aa216e5",
+          "existingArabicOccurrenceId": "fawaz:df57907be352:nasai:78"
+        }
+      ],
+      "expectedAddedCount": 1,
+      "actualAddedCount": 0,
+      "newArabicCount": 0,
+      "publicationStatus": "staged_pending_hosted_validation",
+      "branch": "books/hi-hisn-short80-s008-f01-reviewed",
+      "pullRequest": null,
+      "commit": null,
+      "buildReceipt": {
+        "privateCanonicalSHA256": "b359cfae4f5347aa70eca9afe7e464b2cc220ffa70daa90255adb70b0533e346",
+        "privateReaderSHA256": "5de041488d76690c21492280b8cf372d39151e9909a522e67585c201b3792502"
+      },
+      "deploymentReceipt": null,
+      "liveRecordsChecked": [],
+      "readerScreenshotCount": 0,
+      "alreadyIntegrated": [],
+      "held": [
+        {
+          "id": "hi:hisn-risala-short80-55649737:s001-quran-opening-p008",
+          "reason": "Source-context review remains pending."
+        }
+      ],
+      "earliestPendingGap": "s001-quran-opening-p008",
+      "nextSourceItemToReview": "s001-quran-opening-p008",
+      "nextReviewedItemWaitingIntegration": "hi:hisn-risala-short80-55649737:s008-f01"
     }
   ],
   "integrationResume": {
