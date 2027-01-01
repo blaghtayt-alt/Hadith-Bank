@@ -27731,15 +27731,106 @@
         }
       ],
       "expectedAddedCount": 1,
-      "actualAddedCount": 0,
+      "actualAddedCount": 1,
       "newArabicCount": 0,
-      "publicationStatus": "staged_pending_hosted_validation",
+      "publicationStatus": "verified_live_both_readers",
       "branch": "books/hi-hisn-short80-s028-f13-reviewed",
-      "pullRequest": null,
-      "commit": null,
+      "pullRequest": "https://github.com/blaghtayt-alt/Hadith-Bank/pull/142",
+      "commit": "678718a7d3c61043ff06f76b10f21c0092734edd",
       "buildReceipt": {
         "privateCanonicalSHA256": "5f4d97f12e15e062eee093580d0366d91720377f2998a5c9ab1a594adbeaa3da",
         "privateReaderSHA256": "cbad11e8521321ce2d01fe5cce3f588d996407a36179d37bbfca5525793cfee7"
+      },
+      "deploymentReceipt": {
+        "dualLiveSHA256": "88f873d19273c59123783ddb2e922720770c969b4ae6acb7890cf481e3dbdc48"
+      },
+      "liveRecordsChecked": [
+        {
+          "id": "hi:hisn-risala-short80-55649737:s028-f13",
+          "original": "https://blaghtayt-alt.github.io/Hadith-Bank/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/b5b94b9f869dd101628d470b.html",
+          "next": "https://blaghtayt-alt.github.io/Hadith-Bank-Next/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/b5b94b9f869dd101628d470b.html"
+        }
+      ],
+      "readerScreenshotCount": 0,
+      "alreadyIntegrated": [],
+      "held": [
+        {
+          "id": "hi:hisn-risala-short80-55649737:s005-f01",
+          "reason": "Separate Arabic source reference remains on admission and reuse hold."
+        }
+      ],
+      "earliestPendingGap": "s005-f01",
+      "nextSourceItemToReview": "s005-f01",
+      "nextReviewedItemWaitingIntegration": "hi:hisn-risala-short80-55649737:s028-f13"
+    },
+    {
+      "batchId": "hi-hisn-short80-three-qualified-reviewed",
+      "book": "Hindi Hisn al-Muslim short edition",
+      "sourceLanguage": "hi",
+      "sourceEdition": "hi-hisn-risala-short80-55649737",
+      "sourceManifest": {
+        "path": "materials/hi-hisn-risala-short80-55649737/manifest.json",
+        "sha256": "fb32b2298649d98f205b6d14534d5249e845d93e5c29ede7a1da484172661c99"
+      },
+      "sourceCheckpoint": {
+        "version": "three-qualified-source-and-reuse-preflights",
+        "manifests": [
+          {
+            "occurrence": "hi:hisn-risala-short80-55649737:s034-f01",
+            "sha256": "a884e5df24b12aae182ec8ae158f5fdb22ff1313426e01d529fea869a3cbbe22"
+          },
+          {
+            "occurrence": "hi:hisn-risala-short80-55649737:s102-f01",
+            "sha256": "bbf130131f51de6b9ae2d843c3bb8ea5facc2c0630da553fedd67cfc20e29442"
+          },
+          {
+            "occurrence": "hi:hisn-risala-short80-55649737:s108-f02",
+            "sha256": "e4d97b7d9a2e45ad6c007fc3389d00d50feb54393a6871e273f195f32f13e21e"
+          }
+        ]
+      },
+      "includedOccurrenceIds": [
+        "hi:hisn-risala-short80-55649737:s034-f01",
+        "hi:hisn-risala-short80-55649737:s102-f01",
+        "hi:hisn-risala-short80-55649737:s108-f02"
+      ],
+      "occurrenceEvidence": [
+        {
+          "id": "hi:hisn-risala-short80-55649737:s034-f01",
+          "source": [
+            41,
+            42
+          ],
+          "translationSHA256": "14b4268e3592a00c94c02b52396e1e6fa9b0671ea89d4304040f70838a0a9e9b",
+          "existingArabicOccurrenceId": "fa-targhib-v2-p04036-u01"
+        },
+        {
+          "id": "hi:hisn-risala-short80-55649737:s102-f01",
+          "source": [
+            61
+          ],
+          "translationSHA256": "b50f5821f3f59f4bf108788da7139f3459c2d1a056f04cd072d981d0932fb11e",
+          "existingArabicOccurrenceId": "fa-riyadh-heravi-0975"
+        },
+        {
+          "id": "hi:hisn-risala-short80-55649737:s108-f02",
+          "source": [
+            63
+          ],
+          "translationSHA256": "653b7180cd99c444c2e5db29b9d85435016180629a129affebf0d6e44a7b07ec",
+          "existingArabicOccurrenceId": "ar-hisn-binwahaf-source-references:n225"
+        }
+      ],
+      "expectedAddedCount": 3,
+      "actualAddedCount": 0,
+      "newArabicCount": 0,
+      "publicationStatus": "staged_pending_hosted_validation",
+      "branch": "books/hi-hisn-short80-three-qualified-reviewed",
+      "pullRequest": null,
+      "commit": null,
+      "buildReceipt": {
+        "privateCanonicalSHA256": "0ad80c9afda798004be973dff0ae617dcc32e5ceace4adf52a63caeaa7c0729d",
+        "privateReaderSHA256": "a82032e81c08d808e4fbb57e495e14006c5afc4cb1eb573381274779668a3bd9"
       },
       "deploymentReceipt": null,
       "liveRecordsChecked": [],
@@ -27753,7 +27844,7 @@
       ],
       "earliestPendingGap": "s005-f01",
       "nextSourceItemToReview": "s005-f01",
-      "nextReviewedItemWaitingIntegration": "hi:hisn-risala-short80-55649737:s028-f13"
+      "nextReviewedItemWaitingIntegration": "hi:hisn-risala-short80-55649737:s034-f01"
     }
   ],
   "integrationResume": {
