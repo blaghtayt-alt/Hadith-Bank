@@ -27922,15 +27922,89 @@
         }
       ],
       "expectedAddedCount": 3,
-      "actualAddedCount": 0,
+      "actualAddedCount": 3,
       "newArabicCount": 0,
-      "publicationStatus": "staged_pending_hosted_validation",
+      "publicationStatus": "verified_live_both_readers",
       "branch": "books/hi-hisn-short80-funeral-and-thunder-prayers",
-      "pullRequest": null,
-      "commit": null,
+      "pullRequest": "https://github.com/blaghtayt-alt/Hadith-Bank/pull/144",
+      "commit": "68aee4b0657ad5f52095a52304ca0a965cc1018a",
       "buildReceipt": {
         "privateCanonicalSHA256": "2719ae93b6606b678b81256176e008fc5cedce4760a42f273bb3c1f2fbe33ab5",
         "privateReaderSHA256": "2c3dc224132c25fe7e3315d209643ec5357eb4aca11ff30a50e55706679d02ac"
+      },
+      "deploymentReceipt": {
+        "dualLiveSHA256": "1896b264e09035f972b6d6dd9ea0c9bac170ba8f0711af0d1e79d68fe123541f"
+      },
+      "liveRecordsChecked": [
+        {
+          "id": "hi:hisn-risala-short80-55649737:s056-f01",
+          "original": "https://blaghtayt-alt.github.io/Hadith-Bank/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/eaec6fda1dce4a4084ea3466.html",
+          "next": "https://blaghtayt-alt.github.io/Hadith-Bank-Next/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/eaec6fda1dce4a4084ea3466.html"
+        },
+        {
+          "id": "hi:hisn-risala-short80-55649737:s056-f03",
+          "original": "https://blaghtayt-alt.github.io/Hadith-Bank/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/f1862a62dc89655d4212c491.html",
+          "next": "https://blaghtayt-alt.github.io/Hadith-Bank-Next/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/f1862a62dc89655d4212c491.html"
+        },
+        {
+          "id": "hi:hisn-risala-short80-55649737:s062-f01",
+          "original": "https://blaghtayt-alt.github.io/Hadith-Bank/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/d786a42eb59761110630f6ef.html",
+          "next": "https://blaghtayt-alt.github.io/Hadith-Bank-Next/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/d786a42eb59761110630f6ef.html"
+        }
+      ],
+      "readerScreenshotCount": 0,
+      "alreadyIntegrated": [],
+      "held": [
+        {
+          "id": "hi:hisn-risala-short80-55649737:s005-f01",
+          "reason": "Separate Arabic source reference remains on admission and reuse hold."
+        }
+      ],
+      "earliestPendingGap": "s005-f01",
+      "nextSourceItemToReview": "s005-f01",
+      "nextReviewedItemWaitingIntegration": "hi:hisn-risala-short80-55649737:s056-f01"
+    },
+    {
+      "batchId": "hi-hisn-short80-bedtime-prayer-f06",
+      "book": "Hindi Hisn al-Muslim short edition",
+      "sourceLanguage": "hi",
+      "sourceEdition": "hi-hisn-risala-short80-55649737",
+      "sourceManifest": {
+        "path": "materials/hi-hisn-risala-short80-55649737/manifest.json",
+        "sha256": "141632509c7512128d3357c776c38105c0189a84e7042a388398355a12d84bed"
+      },
+      "sourceCheckpoint": {
+        "version": "bedtime-source-and-reuse-preflights",
+        "manifests": [
+          {
+            "occurrence": "hi:hisn-risala-short80-55649737:s028-f06",
+            "sha256": "af9300777155b4cd0980816352a1bf804eacad8a3288c5316bf9860fd3e0612d"
+          }
+        ]
+      },
+      "includedOccurrenceIds": [
+        "hi:hisn-risala-short80-55649737:s028-f06"
+      ],
+      "occurrenceEvidence": [
+        {
+          "id": "hi:hisn-risala-short80-55649737:s028-f06",
+          "source": [
+            38
+          ],
+          "translationSHA256": "faf1fdd4d24b3f8008bd4e740ff97189e56784dc69472772cdd1440fa6c82000",
+          "existingArabicOccurrenceId": "fawaz:df57907be352:abudawud:5045"
+        }
+      ],
+      "expectedAddedCount": 1,
+      "actualAddedCount": 0,
+      "newArabicCount": 0,
+      "publicationStatus": "staged_pending_hosted_validation",
+      "branch": "books/hi-hisn-short80-bedtime-prayer-f06",
+      "pullRequest": null,
+      "commit": null,
+      "buildReceipt": {
+        "privateCanonicalSHA256": "ca5f3a329e335f86fcc6851eed801716e8ede961ac765844f479298a43b68fb5",
+        "privateReaderSHA256": "790db72ddaa56625dae79bd5d1ff2e6881a5f8004dd6eeb21ef197ba2003aae3"
       },
       "deploymentReceipt": null,
       "liveRecordsChecked": [],
@@ -27944,7 +28018,7 @@
       ],
       "earliestPendingGap": "s005-f01",
       "nextSourceItemToReview": "s005-f01",
-      "nextReviewedItemWaitingIntegration": "hi:hisn-risala-short80-55649737:s056-f01"
+      "nextReviewedItemWaitingIntegration": "hi:hisn-risala-short80-55649737:s028-f06"
     }
   ],
   "integrationResume": {
