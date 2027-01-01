@@ -27822,15 +27822,115 @@
         }
       ],
       "expectedAddedCount": 3,
-      "actualAddedCount": 0,
+      "actualAddedCount": 3,
       "newArabicCount": 0,
-      "publicationStatus": "staged_pending_hosted_validation",
+      "publicationStatus": "verified_live_both_readers",
       "branch": "books/hi-hisn-short80-three-qualified-reviewed",
-      "pullRequest": null,
-      "commit": null,
+      "pullRequest": "https://github.com/blaghtayt-alt/Hadith-Bank/pull/143",
+      "commit": "7bb184e3bf96cb16f45345205d062364d382a02e",
       "buildReceipt": {
         "privateCanonicalSHA256": "0ad80c9afda798004be973dff0ae617dcc32e5ceace4adf52a63caeaa7c0729d",
         "privateReaderSHA256": "a82032e81c08d808e4fbb57e495e14006c5afc4cb1eb573381274779668a3bd9"
+      },
+      "deploymentReceipt": {
+        "dualLiveSHA256": "cfd4b02f145d83e8cf2e9f1e2088ad42bd07b15e1e4a46967f3dc8e71d806047"
+      },
+      "liveRecordsChecked": [
+        {
+          "id": "hi:hisn-risala-short80-55649737:s034-f01",
+          "original": "https://blaghtayt-alt.github.io/Hadith-Bank/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/6c6f28d006215be375b4cbe7.html",
+          "next": "https://blaghtayt-alt.github.io/Hadith-Bank-Next/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/6c6f28d006215be375b4cbe7.html"
+        },
+        {
+          "id": "hi:hisn-risala-short80-55649737:s102-f01",
+          "original": "https://blaghtayt-alt.github.io/Hadith-Bank/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/412a5f1fdd4026332006ac3b.html",
+          "next": "https://blaghtayt-alt.github.io/Hadith-Bank-Next/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/412a5f1fdd4026332006ac3b.html"
+        },
+        {
+          "id": "hi:hisn-risala-short80-55649737:s108-f02",
+          "original": "https://blaghtayt-alt.github.io/Hadith-Bank/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/5ead21dda0d76ea1bcea18ec.html",
+          "next": "https://blaghtayt-alt.github.io/Hadith-Bank-Next/hadith/hi/hisn-al-muslim/islamhouse-hisn-hindi-80-page-55649737/5ead21dda0d76ea1bcea18ec.html"
+        }
+      ],
+      "readerScreenshotCount": 0,
+      "alreadyIntegrated": [],
+      "held": [
+        {
+          "id": "hi:hisn-risala-short80-55649737:s005-f01",
+          "reason": "Separate Arabic source reference remains on admission and reuse hold."
+        }
+      ],
+      "earliestPendingGap": "s005-f01",
+      "nextSourceItemToReview": "s005-f01",
+      "nextReviewedItemWaitingIntegration": "hi:hisn-risala-short80-55649737:s034-f01"
+    },
+    {
+      "batchId": "hi-hisn-short80-funeral-and-thunder-prayers",
+      "book": "Hindi Hisn al-Muslim short edition",
+      "sourceLanguage": "hi",
+      "sourceEdition": "hi-hisn-risala-short80-55649737",
+      "sourceManifest": {
+        "path": "materials/hi-hisn-risala-short80-55649737/manifest.json",
+        "sha256": "5ea68a97745b0f42d17004ff2c7f4ebb10626d1f8c30e1833edcd21ffc30c298"
+      },
+      "sourceCheckpoint": {
+        "version": "funeral-and-thunder-source-and-reuse-preflights",
+        "manifests": [
+          {
+            "occurrence": "hi:hisn-risala-short80-55649737:s056-f01",
+            "sha256": "0d87e48f02c15701b02c15c4a0cf60f80cd89430220aae05a611e83c27976e08"
+          },
+          {
+            "occurrence": "hi:hisn-risala-short80-55649737:s056-f03",
+            "sha256": "fc325b891ee8ea8217d5627aefbc3ec0c5e71147322a1597b1b528a8ad1ed000"
+          },
+          {
+            "occurrence": "hi:hisn-risala-short80-55649737:s062-f01",
+            "sha256": "c04d185853581988c66b93eede36661d1382d231ca147a88e4933e258a40ec2e"
+          }
+        ]
+      },
+      "includedOccurrenceIds": [
+        "hi:hisn-risala-short80-55649737:s056-f01",
+        "hi:hisn-risala-short80-55649737:s056-f03",
+        "hi:hisn-risala-short80-55649737:s062-f01"
+      ],
+      "occurrenceEvidence": [
+        {
+          "id": "hi:hisn-risala-short80-55649737:s056-f01",
+          "source": [
+            50
+          ],
+          "translationSHA256": "20c939162d6f0dc3fb8962caea060e8d530c2405b25198b85137dd4c5e8917fa",
+          "existingArabicOccurrenceId": "ar-hisn-binwahaf-source-references:n160"
+        },
+        {
+          "id": "hi:hisn-risala-short80-55649737:s056-f03",
+          "source": [
+            50
+          ],
+          "translationSHA256": "1c107a946dca5c5f93df04e3ef7d33fef88116514fab80e5efa324220b1fdeb4",
+          "existingArabicOccurrenceId": "ar-hisn-binwahaf-source-references:n161"
+        },
+        {
+          "id": "hi:hisn-risala-short80-55649737:s062-f01",
+          "source": [
+            52
+          ],
+          "translationSHA256": "602fcea64f7bd3e45dfa30c1394b2c2bc274aad3e760a2aa72a27bef852379df",
+          "existingArabicOccurrenceId": "ar-hisn-binwahaf-source-references:n168"
+        }
+      ],
+      "expectedAddedCount": 3,
+      "actualAddedCount": 0,
+      "newArabicCount": 0,
+      "publicationStatus": "staged_pending_hosted_validation",
+      "branch": "books/hi-hisn-short80-funeral-and-thunder-prayers",
+      "pullRequest": null,
+      "commit": null,
+      "buildReceipt": {
+        "privateCanonicalSHA256": "2719ae93b6606b678b81256176e008fc5cedce4760a42f273bb3c1f2fbe33ab5",
+        "privateReaderSHA256": "2c3dc224132c25fe7e3315d209643ec5357eb4aca11ff30a50e55706679d02ac"
       },
       "deploymentReceipt": null,
       "liveRecordsChecked": [],
@@ -27844,7 +27944,7 @@
       ],
       "earliestPendingGap": "s005-f01",
       "nextSourceItemToReview": "s005-f01",
-      "nextReviewedItemWaitingIntegration": "hi:hisn-risala-short80-55649737:s034-f01"
+      "nextReviewedItemWaitingIntegration": "hi:hisn-risala-short80-55649737:s056-f01"
     }
   ],
   "integrationResume": {
